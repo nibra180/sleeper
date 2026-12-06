@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:00:44.047Z",
+  "generatedAt": "2026-12-06T16:45:25.401Z",
   "source": {
     "provider": "Sleeper API",
     "leagueId": "1400190366010863616",
@@ -328,12 +328,12 @@
         "age": 27
       },
       {
-        "id": "9997",
-        "name": "Zay Flowers",
-        "firstName": "Zay",
-        "lastName": "Flowers",
+        "id": "5947",
+        "name": "Jakobi Meyers",
+        "firstName": "Jakobi",
+        "lastName": "Meyers",
         "position": "WR",
-        "team": "BAL",
+        "team": "JAX",
         "status": "Active",
         "injuryStatus": null,
         "injuryBodyPart": null,
@@ -341,29 +341,29 @@
         "fantasyPositions": [
           "WR"
         ],
-        "depthChartPosition": "SWR",
+        "depthChartPosition": "RWR",
         "depthChartOrder": 1,
-        "yearsExp": 3,
-        "age": 26
+        "yearsExp": 7,
+        "age": 30
       },
       {
-        "id": "5022",
-        "name": "Dallas Goedert",
-        "firstName": "Dallas",
-        "lastName": "Goedert",
+        "id": "12506",
+        "name": "Harold Fannin Jr.",
+        "firstName": "Harold",
+        "lastName": "Fannin Jr.",
         "position": "TE",
-        "team": "PHI",
+        "team": "CLE",
         "status": "Active",
-        "injuryStatus": "Out",
-        "injuryBodyPart": "Shoulder",
+        "injuryStatus": null,
+        "injuryBodyPart": null,
         "injuryNotes": null,
         "fantasyPositions": [
           "TE"
         ],
         "depthChartPosition": "TE",
-        "depthChartOrder": 5,
-        "yearsExp": 8,
-        "age": 31
+        "depthChartOrder": 1,
+        "yearsExp": 1,
+        "age": 22
       },
       {
         "id": "8137",
@@ -436,23 +436,23 @@
         "age": 25
       },
       {
-        "id": "12506",
-        "name": "Harold Fannin Jr.",
-        "firstName": "Harold",
-        "lastName": "Fannin Jr.",
+        "id": "5022",
+        "name": "Dallas Goedert",
+        "firstName": "Dallas",
+        "lastName": "Goedert",
         "position": "TE",
-        "team": "CLE",
+        "team": "PHI",
         "status": "Active",
-        "injuryStatus": null,
-        "injuryBodyPart": null,
+        "injuryStatus": "Out",
+        "injuryBodyPart": "Shoulder",
         "injuryNotes": null,
         "fantasyPositions": [
           "TE"
         ],
         "depthChartPosition": "TE",
-        "depthChartOrder": 1,
-        "yearsExp": 1,
-        "age": 22
+        "depthChartOrder": 5,
+        "yearsExp": 8,
+        "age": 31
       },
       {
         "id": "5859",
@@ -472,25 +472,6 @@
         "depthChartOrder": 6,
         "yearsExp": 7,
         "age": 29
-      },
-      {
-        "id": "5947",
-        "name": "Jakobi Meyers",
-        "firstName": "Jakobi",
-        "lastName": "Meyers",
-        "position": "WR",
-        "team": "JAX",
-        "status": "Active",
-        "injuryStatus": null,
-        "injuryBodyPart": null,
-        "injuryNotes": null,
-        "fantasyPositions": [
-          "WR"
-        ],
-        "depthChartPosition": "RWR",
-        "depthChartOrder": 1,
-        "yearsExp": 7,
-        "age": 30
       },
       {
         "id": "7611",
@@ -529,29 +510,28 @@
         "depthChartOrder": 2,
         "yearsExp": 4,
         "age": 26
-      }
-    ],
-    "reserve": [
+      },
       {
-        "id": "12472",
-        "name": "Raheim Sanders",
-        "firstName": "Raheim",
-        "lastName": "Sanders",
-        "position": "RB",
-        "team": "CLE",
+        "id": "9997",
+        "name": "Zay Flowers",
+        "firstName": "Zay",
+        "lastName": "Flowers",
+        "position": "WR",
+        "team": "BAL",
         "status": "Active",
         "injuryStatus": null,
         "injuryBodyPart": null,
         "injuryNotes": null,
         "fantasyPositions": [
-          "RB"
+          "WR"
         ],
-        "depthChartPosition": "RB",
-        "depthChartOrder": 3,
-        "yearsExp": 1,
-        "age": 24
+        "depthChartPosition": "SWR",
+        "depthChartOrder": 1,
+        "yearsExp": 3,
+        "age": 26
       }
     ],
+    "reserve": [],
     "taxi": [],
     "allPlayers": [
       {
@@ -610,25 +590,6 @@
         "depthChartOrder": 3,
         "yearsExp": 2,
         "age": 27
-      },
-      {
-        "id": "12472",
-        "name": "Raheim Sanders",
-        "firstName": "Raheim",
-        "lastName": "Sanders",
-        "position": "RB",
-        "team": "CLE",
-        "status": "Active",
-        "injuryStatus": null,
-        "injuryBodyPart": null,
-        "injuryNotes": null,
-        "fantasyPositions": [
-          "RB"
-        ],
-        "depthChartPosition": "RB",
-        "depthChartOrder": 3,
-        "yearsExp": 1,
-        "age": 24
       },
       {
         "id": "12474",
@@ -1248,12 +1209,12 @@
             "age": 27
           },
           {
-            "id": "9997",
-            "name": "Zay Flowers",
-            "firstName": "Zay",
-            "lastName": "Flowers",
+            "id": "5947",
+            "name": "Jakobi Meyers",
+            "firstName": "Jakobi",
+            "lastName": "Meyers",
             "position": "WR",
-            "team": "BAL",
+            "team": "JAX",
             "status": "Active",
             "injuryStatus": null,
             "injuryBodyPart": null,
@@ -1261,29 +1222,29 @@
             "fantasyPositions": [
               "WR"
             ],
-            "depthChartPosition": "SWR",
+            "depthChartPosition": "RWR",
             "depthChartOrder": 1,
-            "yearsExp": 3,
-            "age": 26
+            "yearsExp": 7,
+            "age": 30
           },
           {
-            "id": "5022",
-            "name": "Dallas Goedert",
-            "firstName": "Dallas",
-            "lastName": "Goedert",
+            "id": "12506",
+            "name": "Harold Fannin Jr.",
+            "firstName": "Harold",
+            "lastName": "Fannin Jr.",
             "position": "TE",
-            "team": "PHI",
+            "team": "CLE",
             "status": "Active",
-            "injuryStatus": "Out",
-            "injuryBodyPart": "Shoulder",
+            "injuryStatus": null,
+            "injuryBodyPart": null,
             "injuryNotes": null,
             "fantasyPositions": [
               "TE"
             ],
             "depthChartPosition": "TE",
-            "depthChartOrder": 5,
-            "yearsExp": 8,
-            "age": 31
+            "depthChartOrder": 1,
+            "yearsExp": 1,
+            "age": 22
           },
           {
             "id": "8137",
@@ -1337,25 +1298,6 @@
         ],
         "bench": [
           {
-            "id": "12472",
-            "name": "Raheim Sanders",
-            "firstName": "Raheim",
-            "lastName": "Sanders",
-            "position": "RB",
-            "team": "CLE",
-            "status": "Active",
-            "injuryStatus": null,
-            "injuryBodyPart": null,
-            "injuryNotes": null,
-            "fantasyPositions": [
-              "RB"
-            ],
-            "depthChartPosition": "RB",
-            "depthChartOrder": 3,
-            "yearsExp": 1,
-            "age": 24
-          },
-          {
             "id": "12474",
             "name": "Woody Marks",
             "firstName": "Woody",
@@ -1375,23 +1317,23 @@
             "age": 25
           },
           {
-            "id": "12506",
-            "name": "Harold Fannin Jr.",
-            "firstName": "Harold",
-            "lastName": "Fannin Jr.",
+            "id": "5022",
+            "name": "Dallas Goedert",
+            "firstName": "Dallas",
+            "lastName": "Goedert",
             "position": "TE",
-            "team": "CLE",
+            "team": "PHI",
             "status": "Active",
-            "injuryStatus": null,
-            "injuryBodyPart": null,
+            "injuryStatus": "Out",
+            "injuryBodyPart": "Shoulder",
             "injuryNotes": null,
             "fantasyPositions": [
               "TE"
             ],
             "depthChartPosition": "TE",
-            "depthChartOrder": 1,
-            "yearsExp": 1,
-            "age": 22
+            "depthChartOrder": 5,
+            "yearsExp": 8,
+            "age": 31
           },
           {
             "id": "5859",
@@ -1411,25 +1353,6 @@
             "depthChartOrder": 6,
             "yearsExp": 7,
             "age": 29
-          },
-          {
-            "id": "5947",
-            "name": "Jakobi Meyers",
-            "firstName": "Jakobi",
-            "lastName": "Meyers",
-            "position": "WR",
-            "team": "JAX",
-            "status": "Active",
-            "injuryStatus": null,
-            "injuryBodyPart": null,
-            "injuryNotes": null,
-            "fantasyPositions": [
-              "WR"
-            ],
-            "depthChartPosition": "RWR",
-            "depthChartOrder": 1,
-            "yearsExp": 7,
-            "age": 30
           },
           {
             "id": "7611",
@@ -1467,6 +1390,25 @@
             "depthChartPosition": "SWR",
             "depthChartOrder": 2,
             "yearsExp": 4,
+            "age": 26
+          },
+          {
+            "id": "9997",
+            "name": "Zay Flowers",
+            "firstName": "Zay",
+            "lastName": "Flowers",
+            "position": "WR",
+            "team": "BAL",
+            "status": "Active",
+            "injuryStatus": null,
+            "injuryBodyPart": null,
+            "injuryNotes": null,
+            "fantasyPositions": [
+              "WR"
+            ],
+            "depthChartPosition": "SWR",
+            "depthChartOrder": 1,
+            "yearsExp": 3,
             "age": 26
           }
         ]
@@ -1741,7 +1683,7 @@
                 "WR"
               ],
               "depthChartPosition": "SWR",
-              "depthChartOrder": 9,
+              "depthChartOrder": 11,
               "yearsExp": 0,
               "age": 23
             },
@@ -2483,12 +2425,12 @@
               "age": 27
             },
             {
-              "id": "9997",
-              "name": "Zay Flowers",
-              "firstName": "Zay",
-              "lastName": "Flowers",
+              "id": "5947",
+              "name": "Jakobi Meyers",
+              "firstName": "Jakobi",
+              "lastName": "Meyers",
               "position": "WR",
-              "team": "BAL",
+              "team": "JAX",
               "status": "Active",
               "injuryStatus": null,
               "injuryBodyPart": null,
@@ -2496,29 +2438,29 @@
               "fantasyPositions": [
                 "WR"
               ],
-              "depthChartPosition": "SWR",
+              "depthChartPosition": "RWR",
               "depthChartOrder": 1,
-              "yearsExp": 3,
-              "age": 26
+              "yearsExp": 7,
+              "age": 30
             },
             {
-              "id": "5022",
-              "name": "Dallas Goedert",
-              "firstName": "Dallas",
-              "lastName": "Goedert",
+              "id": "12506",
+              "name": "Harold Fannin Jr.",
+              "firstName": "Harold",
+              "lastName": "Fannin Jr.",
               "position": "TE",
-              "team": "PHI",
+              "team": "CLE",
               "status": "Active",
-              "injuryStatus": "Out",
-              "injuryBodyPart": "Shoulder",
+              "injuryStatus": null,
+              "injuryBodyPart": null,
               "injuryNotes": null,
               "fantasyPositions": [
                 "TE"
               ],
               "depthChartPosition": "TE",
-              "depthChartOrder": 5,
-              "yearsExp": 8,
-              "age": 31
+              "depthChartOrder": 1,
+              "yearsExp": 1,
+              "age": 22
             },
             {
               "id": "8137",
@@ -2572,25 +2514,6 @@
           ],
           "bench": [
             {
-              "id": "12472",
-              "name": "Raheim Sanders",
-              "firstName": "Raheim",
-              "lastName": "Sanders",
-              "position": "RB",
-              "team": "CLE",
-              "status": "Active",
-              "injuryStatus": null,
-              "injuryBodyPart": null,
-              "injuryNotes": null,
-              "fantasyPositions": [
-                "RB"
-              ],
-              "depthChartPosition": "RB",
-              "depthChartOrder": 3,
-              "yearsExp": 1,
-              "age": 24
-            },
-            {
               "id": "12474",
               "name": "Woody Marks",
               "firstName": "Woody",
@@ -2610,23 +2533,23 @@
               "age": 25
             },
             {
-              "id": "12506",
-              "name": "Harold Fannin Jr.",
-              "firstName": "Harold",
-              "lastName": "Fannin Jr.",
+              "id": "5022",
+              "name": "Dallas Goedert",
+              "firstName": "Dallas",
+              "lastName": "Goedert",
               "position": "TE",
-              "team": "CLE",
+              "team": "PHI",
               "status": "Active",
-              "injuryStatus": null,
-              "injuryBodyPart": null,
+              "injuryStatus": "Out",
+              "injuryBodyPart": "Shoulder",
               "injuryNotes": null,
               "fantasyPositions": [
                 "TE"
               ],
               "depthChartPosition": "TE",
-              "depthChartOrder": 1,
-              "yearsExp": 1,
-              "age": 22
+              "depthChartOrder": 5,
+              "yearsExp": 8,
+              "age": 31
             },
             {
               "id": "5859",
@@ -2646,25 +2569,6 @@
               "depthChartOrder": 6,
               "yearsExp": 7,
               "age": 29
-            },
-            {
-              "id": "5947",
-              "name": "Jakobi Meyers",
-              "firstName": "Jakobi",
-              "lastName": "Meyers",
-              "position": "WR",
-              "team": "JAX",
-              "status": "Active",
-              "injuryStatus": null,
-              "injuryBodyPart": null,
-              "injuryNotes": null,
-              "fantasyPositions": [
-                "WR"
-              ],
-              "depthChartPosition": "RWR",
-              "depthChartOrder": 1,
-              "yearsExp": 7,
-              "age": 30
             },
             {
               "id": "7611",
@@ -2702,6 +2606,25 @@
               "depthChartPosition": "SWR",
               "depthChartOrder": 2,
               "yearsExp": 4,
+              "age": 26
+            },
+            {
+              "id": "9997",
+              "name": "Zay Flowers",
+              "firstName": "Zay",
+              "lastName": "Flowers",
+              "position": "WR",
+              "team": "BAL",
+              "status": "Active",
+              "injuryStatus": null,
+              "injuryBodyPart": null,
+              "injuryNotes": null,
+              "fantasyPositions": [
+                "WR"
+              ],
+              "depthChartPosition": "SWR",
+              "depthChartOrder": 1,
+              "yearsExp": 3,
               "age": 26
             }
           ]
@@ -2848,7 +2771,7 @@
                 "WR"
               ],
               "depthChartPosition": "SWR",
-              "depthChartOrder": 7,
+              "depthChartOrder": 9,
               "yearsExp": 7,
               "age": 30
             },
@@ -3577,7 +3500,7 @@
                 "WR"
               ],
               "depthChartPosition": null,
-              "depthChartOrder": 7,
+              "depthChartOrder": 9,
               "yearsExp": 1,
               "age": 24
             },
@@ -4327,12 +4250,12 @@
               "age": 27
             },
             {
-              "id": "6786",
-              "name": "CeeDee Lamb",
-              "firstName": "CeeDee",
-              "lastName": "Lamb",
+              "id": "11646",
+              "name": "Jalen Coker",
+              "firstName": "Jalen",
+              "lastName": "Coker",
               "position": "WR",
-              "team": "DAL",
+              "team": "CAR",
               "status": "Active",
               "injuryStatus": null,
               "injuryBodyPart": null,
@@ -4340,10 +4263,10 @@
               "fantasyPositions": [
                 "WR"
               ],
-              "depthChartPosition": "LWR",
-              "depthChartOrder": 1,
-              "yearsExp": 6,
-              "age": 27
+              "depthChartPosition": "SWR",
+              "depthChartOrder": 2,
+              "yearsExp": 2,
+              "age": 25
             },
             {
               "id": "8112",
@@ -4384,12 +4307,12 @@
               "age": 26
             },
             {
-              "id": "11646",
-              "name": "Jalen Coker",
-              "firstName": "Jalen",
-              "lastName": "Coker",
+              "id": "6786",
+              "name": "CeeDee Lamb",
+              "firstName": "CeeDee",
+              "lastName": "Lamb",
               "position": "WR",
-              "team": "CAR",
+              "team": "DAL",
               "status": "Active",
               "injuryStatus": null,
               "injuryBodyPart": null,
@@ -4397,10 +4320,10 @@
               "fantasyPositions": [
                 "WR"
               ],
-              "depthChartPosition": "SWR",
-              "depthChartOrder": 2,
-              "yearsExp": 2,
-              "age": 25
+              "depthChartPosition": "LWR",
+              "depthChartOrder": 1,
+              "yearsExp": 6,
+              "age": 27
             },
             {
               "id": "6528",
@@ -4473,25 +4396,6 @@
               "age": 22
             },
             {
-              "id": "13301",
-              "name": "Antonio Williams",
-              "firstName": "Antonio",
-              "lastName": "Williams",
-              "position": "WR",
-              "team": "WAS",
-              "status": "Active",
-              "injuryStatus": "Out",
-              "injuryBodyPart": "Knee - Meniscus",
-              "injuryNotes": "Surgery",
-              "fantasyPositions": [
-                "WR"
-              ],
-              "depthChartPosition": "LWR",
-              "depthChartOrder": 8,
-              "yearsExp": 0,
-              "age": 22
-            },
-            {
               "id": "13322",
               "name": "Sam Roush",
               "firstName": "Sam",
@@ -4528,6 +4432,25 @@
               "depthChartOrder": 2,
               "yearsExp": 6,
               "age": 28
+            },
+            {
+              "id": "8135",
+              "name": "Treylon Burks",
+              "firstName": "Treylon",
+              "lastName": "Burks",
+              "position": "WR",
+              "team": "WAS",
+              "status": "Active",
+              "injuryStatus": null,
+              "injuryBodyPart": null,
+              "injuryNotes": null,
+              "fantasyPositions": [
+                "WR"
+              ],
+              "depthChartPosition": "RWR",
+              "depthChartOrder": 2,
+              "yearsExp": 4,
+              "age": 26
             },
             {
               "id": "8155",
@@ -5127,7 +5050,7 @@
                 "WR"
               ],
               "depthChartPosition": null,
-              "depthChartOrder": 6,
+              "depthChartOrder": 7,
               "yearsExp": 4,
               "age": 25
             },
@@ -5657,7 +5580,7 @@
             "WR"
           ],
           "depthChartPosition": "SWR",
-          "depthChartOrder": 9,
+          "depthChartOrder": 11,
           "yearsExp": 0,
           "age": 23
         }
@@ -5812,7 +5735,7 @@
             "WR"
           ],
           "depthChartPosition": "SWR",
-          "depthChartOrder": 9,
+          "depthChartOrder": 11,
           "yearsExp": 0,
           "age": 23
         },
@@ -6724,7 +6647,7 @@
             "WR"
           ],
           "depthChartPosition": "SWR",
-          "depthChartOrder": 7,
+          "depthChartOrder": 9,
           "yearsExp": 7,
           "age": 30
         },
@@ -7065,7 +6988,7 @@
             "WR"
           ],
           "depthChartPosition": "SWR",
-          "depthChartOrder": 7,
+          "depthChartOrder": 9,
           "yearsExp": 7,
           "age": 30
         },
@@ -7430,7 +7353,7 @@
             "WR"
           ],
           "depthChartPosition": null,
-          "depthChartOrder": 7,
+          "depthChartOrder": 9,
           "yearsExp": 1,
           "age": 24
         },
@@ -7644,7 +7567,7 @@
             "WR"
           ],
           "depthChartPosition": null,
-          "depthChartOrder": 7,
+          "depthChartOrder": 9,
           "yearsExp": 1,
           "age": 24
         },
@@ -9942,9 +9865,7 @@
           "depthChartOrder": 1,
           "yearsExp": 7,
           "age": 29
-        }
-      ],
-      "reserve": [
+        },
         {
           "id": "8121",
           "name": "Romeo Doubs",
@@ -9965,6 +9886,7 @@
           "age": 26
         }
       ],
+      "reserve": [],
       "taxi": [],
       "allPlayers": [
         {
@@ -10577,7 +10499,7 @@
             "WR"
           ],
           "depthChartPosition": null,
-          "depthChartOrder": 6,
+          "depthChartOrder": 7,
           "yearsExp": 4,
           "age": 25
         }
@@ -10808,7 +10730,7 @@
             "WR"
           ],
           "depthChartPosition": null,
-          "depthChartOrder": 6,
+          "depthChartOrder": 7,
           "yearsExp": 4,
           "age": 25
         },
@@ -10975,12 +10897,12 @@
           "age": 27
         },
         {
-          "id": "9997",
-          "name": "Zay Flowers",
-          "firstName": "Zay",
-          "lastName": "Flowers",
+          "id": "5947",
+          "name": "Jakobi Meyers",
+          "firstName": "Jakobi",
+          "lastName": "Meyers",
           "position": "WR",
-          "team": "BAL",
+          "team": "JAX",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
@@ -10988,29 +10910,29 @@
           "fantasyPositions": [
             "WR"
           ],
-          "depthChartPosition": "SWR",
+          "depthChartPosition": "RWR",
           "depthChartOrder": 1,
-          "yearsExp": 3,
-          "age": 26
+          "yearsExp": 7,
+          "age": 30
         },
         {
-          "id": "5022",
-          "name": "Dallas Goedert",
-          "firstName": "Dallas",
-          "lastName": "Goedert",
+          "id": "12506",
+          "name": "Harold Fannin Jr.",
+          "firstName": "Harold",
+          "lastName": "Fannin Jr.",
           "position": "TE",
-          "team": "PHI",
+          "team": "CLE",
           "status": "Active",
-          "injuryStatus": "Out",
-          "injuryBodyPart": "Shoulder",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
           "injuryNotes": null,
           "fantasyPositions": [
             "TE"
           ],
           "depthChartPosition": "TE",
-          "depthChartOrder": 5,
-          "yearsExp": 8,
-          "age": 31
+          "depthChartOrder": 1,
+          "yearsExp": 1,
+          "age": 22
         },
         {
           "id": "8137",
@@ -11083,23 +11005,23 @@
           "age": 25
         },
         {
-          "id": "12506",
-          "name": "Harold Fannin Jr.",
-          "firstName": "Harold",
-          "lastName": "Fannin Jr.",
+          "id": "5022",
+          "name": "Dallas Goedert",
+          "firstName": "Dallas",
+          "lastName": "Goedert",
           "position": "TE",
-          "team": "CLE",
+          "team": "PHI",
           "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
+          "injuryStatus": "Out",
+          "injuryBodyPart": "Shoulder",
           "injuryNotes": null,
           "fantasyPositions": [
             "TE"
           ],
           "depthChartPosition": "TE",
-          "depthChartOrder": 1,
-          "yearsExp": 1,
-          "age": 22
+          "depthChartOrder": 5,
+          "yearsExp": 8,
+          "age": 31
         },
         {
           "id": "5859",
@@ -11119,25 +11041,6 @@
           "depthChartOrder": 6,
           "yearsExp": 7,
           "age": 29
-        },
-        {
-          "id": "5947",
-          "name": "Jakobi Meyers",
-          "firstName": "Jakobi",
-          "lastName": "Meyers",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "RWR",
-          "depthChartOrder": 1,
-          "yearsExp": 7,
-          "age": 30
         },
         {
           "id": "7611",
@@ -11176,29 +11079,28 @@
           "depthChartOrder": 2,
           "yearsExp": 4,
           "age": 26
-        }
-      ],
-      "reserve": [
+        },
         {
-          "id": "12472",
-          "name": "Raheim Sanders",
-          "firstName": "Raheim",
-          "lastName": "Sanders",
-          "position": "RB",
-          "team": "CLE",
+          "id": "9997",
+          "name": "Zay Flowers",
+          "firstName": "Zay",
+          "lastName": "Flowers",
+          "position": "WR",
+          "team": "BAL",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
           "injuryNotes": null,
           "fantasyPositions": [
-            "RB"
+            "WR"
           ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 3,
-          "yearsExp": 1,
-          "age": 24
+          "depthChartPosition": "SWR",
+          "depthChartOrder": 1,
+          "yearsExp": 3,
+          "age": 26
         }
       ],
+      "reserve": [],
       "taxi": [],
       "allPlayers": [
         {
@@ -11257,25 +11159,6 @@
           "depthChartOrder": 3,
           "yearsExp": 2,
           "age": 27
-        },
-        {
-          "id": "12472",
-          "name": "Raheim Sanders",
-          "firstName": "Raheim",
-          "lastName": "Sanders",
-          "position": "RB",
-          "team": "CLE",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "RB"
-          ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 3,
-          "yearsExp": 1,
-          "age": 24
         },
         {
           "id": "12474",
@@ -11573,12 +11456,12 @@
           "age": 27
         },
         {
-          "id": "6786",
-          "name": "CeeDee Lamb",
-          "firstName": "CeeDee",
-          "lastName": "Lamb",
+          "id": "11646",
+          "name": "Jalen Coker",
+          "firstName": "Jalen",
+          "lastName": "Coker",
           "position": "WR",
-          "team": "DAL",
+          "team": "CAR",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
@@ -11586,10 +11469,10 @@
           "fantasyPositions": [
             "WR"
           ],
-          "depthChartPosition": "LWR",
-          "depthChartOrder": 1,
-          "yearsExp": 6,
-          "age": 27
+          "depthChartPosition": "SWR",
+          "depthChartOrder": 2,
+          "yearsExp": 2,
+          "age": 25
         },
         {
           "id": "8112",
@@ -11630,12 +11513,12 @@
           "age": 26
         },
         {
-          "id": "11646",
-          "name": "Jalen Coker",
-          "firstName": "Jalen",
-          "lastName": "Coker",
+          "id": "6786",
+          "name": "CeeDee Lamb",
+          "firstName": "CeeDee",
+          "lastName": "Lamb",
           "position": "WR",
-          "team": "CAR",
+          "team": "DAL",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
@@ -11643,10 +11526,10 @@
           "fantasyPositions": [
             "WR"
           ],
-          "depthChartPosition": "SWR",
-          "depthChartOrder": 2,
-          "yearsExp": 2,
-          "age": 25
+          "depthChartPosition": "LWR",
+          "depthChartOrder": 1,
+          "yearsExp": 6,
+          "age": 27
         },
         {
           "id": "6528",
@@ -11719,25 +11602,6 @@
           "age": 22
         },
         {
-          "id": "13301",
-          "name": "Antonio Williams",
-          "firstName": "Antonio",
-          "lastName": "Williams",
-          "position": "WR",
-          "team": "WAS",
-          "status": "Active",
-          "injuryStatus": "Out",
-          "injuryBodyPart": "Knee - Meniscus",
-          "injuryNotes": "Surgery",
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "LWR",
-          "depthChartOrder": 8,
-          "yearsExp": 0,
-          "age": 22
-        },
-        {
           "id": "13322",
           "name": "Sam Roush",
           "firstName": "Sam",
@@ -11774,6 +11638,25 @@
           "depthChartOrder": 2,
           "yearsExp": 6,
           "age": 28
+        },
+        {
+          "id": "8135",
+          "name": "Treylon Burks",
+          "firstName": "Treylon",
+          "lastName": "Burks",
+          "position": "WR",
+          "team": "WAS",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "RWR",
+          "depthChartOrder": 2,
+          "yearsExp": 4,
+          "age": 26
         },
         {
           "id": "8155",
@@ -11894,25 +11777,6 @@
           "age": 22
         },
         {
-          "id": "13301",
-          "name": "Antonio Williams",
-          "firstName": "Antonio",
-          "lastName": "Williams",
-          "position": "WR",
-          "team": "WAS",
-          "status": "Active",
-          "injuryStatus": "Out",
-          "injuryBodyPart": "Knee - Meniscus",
-          "injuryNotes": "Surgery",
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "LWR",
-          "depthChartOrder": 8,
-          "yearsExp": 0,
-          "age": 22
-        },
-        {
           "id": "13322",
           "name": "Sam Roush",
           "firstName": "Sam",
@@ -12025,6 +11889,25 @@
           "depthChartOrder": 1,
           "yearsExp": 4,
           "age": 25
+        },
+        {
+          "id": "8135",
+          "name": "Treylon Burks",
+          "firstName": "Treylon",
+          "lastName": "Burks",
+          "position": "WR",
+          "team": "WAS",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "RWR",
+          "depthChartOrder": 2,
+          "yearsExp": 4,
+          "age": 26
         },
         {
           "id": "8155",
@@ -12696,6 +12579,112 @@
     }
   ],
   "recentTransactions": [
+    {
+      "id": "1435336238180630528",
+      "type": "free_agent",
+      "status": "complete",
+      "createdAt": "2026-12-06T16:08:55.741Z",
+      "week": 13,
+      "rosterIds": [
+        11
+      ],
+      "teams": [
+        "👨🏿‍🦲🐑🐉"
+      ],
+      "adds": [
+        {
+          "player": {
+            "id": "8135",
+            "name": "Treylon Burks",
+            "firstName": "Treylon",
+            "lastName": "Burks",
+            "position": "WR",
+            "team": "WAS",
+            "status": "Active",
+            "injuryStatus": null,
+            "injuryBodyPart": null,
+            "injuryNotes": null,
+            "fantasyPositions": [
+              "WR"
+            ],
+            "depthChartPosition": "RWR",
+            "depthChartOrder": 2,
+            "yearsExp": 4,
+            "age": 26
+          },
+          "rosterId": 11,
+          "team": "👨🏿‍🦲🐑🐉"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "13301",
+            "name": "Antonio Williams",
+            "firstName": "Antonio",
+            "lastName": "Williams",
+            "position": "WR",
+            "team": "WAS",
+            "status": "Active",
+            "injuryStatus": "Out",
+            "injuryBodyPart": "Knee - Meniscus",
+            "injuryNotes": "Surgery",
+            "fantasyPositions": [
+              "WR"
+            ],
+            "depthChartPosition": "LWR",
+            "depthChartOrder": 10,
+            "yearsExp": 0,
+            "age": 22
+          },
+          "rosterId": 11,
+          "team": "👨🏿‍🦲🐑🐉"
+        }
+      ],
+      "waiverBid": null,
+      "draftPicks": []
+    },
+    {
+      "id": "1435296918463848448",
+      "type": "free_agent",
+      "status": "complete",
+      "createdAt": "2026-12-06T13:32:41.191Z",
+      "week": 13,
+      "rosterIds": [
+        10
+      ],
+      "teams": [
+        "Polk High 33"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "id": "12472",
+            "name": "Raheim Sanders",
+            "firstName": "Raheim",
+            "lastName": "Sanders",
+            "position": "RB",
+            "team": "CLE",
+            "status": "Active",
+            "injuryStatus": null,
+            "injuryBodyPart": null,
+            "injuryNotes": null,
+            "fantasyPositions": [
+              "RB"
+            ],
+            "depthChartPosition": "RB",
+            "depthChartOrder": 3,
+            "yearsExp": 1,
+            "age": 24
+          },
+          "rosterId": 10,
+          "team": "Polk High 33"
+        }
+      ],
+      "waiverBid": null,
+      "draftPicks": []
+    },
     {
       "id": "1435045171564642304",
       "type": "free_agent",
@@ -14474,7 +14463,7 @@
     }
   ],
   "ownership": {
-    "ownedPlayerCount": 191,
+    "ownedPlayerCount": 190,
     "byPlayerId": {
       "421": {
         "rosterId": 12,
@@ -14714,7 +14703,7 @@
         "displayName": "nibra180",
         "username": null,
         "source": "roster_endpoint",
-        "slot": "starter"
+        "slot": "bench"
       },
       "5045": {
         "rosterId": 3,
@@ -14794,7 +14783,7 @@
         "displayName": "nibra180",
         "username": null,
         "source": "roster_endpoint",
-        "slot": "bench"
+        "slot": "starter"
       },
       "5967": {
         "rosterId": 5,
@@ -15034,7 +15023,7 @@
         "displayName": "MatthiasvilleMagic",
         "username": null,
         "source": "roster_endpoint",
-        "slot": "reserve"
+        "slot": "bench"
       },
       "8126": {
         "rosterId": 9,
@@ -15074,6 +15063,14 @@
         "displayName": "nibra180",
         "username": null,
         "source": "roster_endpoint",
+        "slot": "bench"
+      },
+      "8135": {
+        "rosterId": 11,
+        "teamName": "👨🏿‍🦲🐑🐉",
+        "displayName": "MrInterception",
+        "username": null,
+        "source": "completed_transaction",
         "slot": "bench"
       },
       "8137": {
@@ -15306,7 +15303,7 @@
         "displayName": "nibra180",
         "username": null,
         "source": "roster_endpoint",
-        "slot": "starter"
+        "slot": "bench"
       },
       "10213": {
         "rosterId": 12,
@@ -15556,14 +15553,6 @@
         "source": "completed_transaction",
         "slot": "bench"
       },
-      "12472": {
-        "rosterId": 10,
-        "teamName": "Polk High 33",
-        "displayName": "nibra180",
-        "username": null,
-        "source": "roster_endpoint",
-        "slot": "reserve"
-      },
       "12474": {
         "rosterId": 10,
         "teamName": "Polk High 33",
@@ -15642,7 +15631,7 @@
         "displayName": "nibra180",
         "username": null,
         "source": "roster_endpoint",
-        "slot": "bench"
+        "slot": "starter"
       },
       "12507": {
         "rosterId": 1,
@@ -15819,14 +15808,6 @@
         "username": null,
         "source": "roster_endpoint",
         "slot": "starter"
-      },
-      "13301": {
-        "rosterId": 11,
-        "teamName": "👨🏿‍🦲🐑🐉",
-        "displayName": "MrInterception",
-        "username": null,
-        "source": "roster_endpoint",
-        "slot": "bench"
       },
       "13322": {
         "rosterId": 11,
@@ -16010,7 +15991,7 @@
   "trending": {
     "adds": [
       {
-        "count": 963837,
+        "count": 1080783,
         "player": {
           "id": "6130",
           "name": "Devin Singletary",
@@ -16041,7 +16022,7 @@
         }
       },
       {
-        "count": 736632,
+        "count": 1036053,
         "player": {
           "id": "11435",
           "name": "Emanuel Wilson",
@@ -16072,7 +16053,7 @@
         }
       },
       {
-        "count": 171549,
+        "count": 195570,
         "player": {
           "id": "9506",
           "name": "Sean Tucker",
@@ -16096,31 +16077,7 @@
         "ownership": null
       },
       {
-        "count": 136801,
-        "player": {
-          "id": "8135",
-          "name": "Treylon Burks",
-          "firstName": "Treylon",
-          "lastName": "Burks",
-          "position": "WR",
-          "team": "WAS",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "RWR",
-          "depthChartOrder": 2,
-          "yearsExp": 4,
-          "age": 26
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 98292,
+        "count": 148506,
         "player": {
           "id": "11603",
           "name": "AJ Barner",
@@ -16144,7 +16101,117 @@
         "ownership": null
       },
       {
-        "count": 86904,
+        "count": 145768,
+        "player": {
+          "id": "8135",
+          "name": "Treylon Burks",
+          "firstName": "Treylon",
+          "lastName": "Burks",
+          "position": "WR",
+          "team": "WAS",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "RWR",
+          "depthChartOrder": 2,
+          "yearsExp": 4,
+          "age": 26
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 11,
+          "teamName": "👨🏿‍🦲🐑🐉",
+          "displayName": "MrInterception",
+          "username": null,
+          "source": "completed_transaction",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 124784,
+        "player": {
+          "id": "8121",
+          "name": "Romeo Doubs",
+          "firstName": "Romeo",
+          "lastName": "Doubs",
+          "position": "WR",
+          "team": "NE",
+          "status": "Active",
+          "injuryStatus": "Questionable",
+          "injuryBodyPart": "Shoulder",
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "RWR",
+          "depthChartOrder": 1,
+          "yearsExp": 4,
+          "age": 26
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 8,
+          "teamName": "MatthiasvilleMagic",
+          "displayName": "MatthiasvilleMagic",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 123480,
+        "player": {
+          "id": "4039",
+          "name": "Cooper Kupp",
+          "firstName": "Cooper",
+          "lastName": "Kupp",
+          "position": "WR",
+          "team": "SEA",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "SWR",
+          "depthChartOrder": 2,
+          "yearsExp": 9,
+          "age": 33
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 105786,
+        "player": {
+          "id": "6783",
+          "name": "Jerry Jeudy",
+          "firstName": "Jerry",
+          "lastName": "Jeudy",
+          "position": "WR",
+          "team": "CLE",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "RWR",
+          "depthChartOrder": 3,
+          "yearsExp": 6,
+          "age": 27
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 103941,
         "player": {
           "id": "10219",
           "name": "Chris Rodriguez Jr.",
@@ -16175,38 +16242,7 @@
         }
       },
       {
-        "count": 84688,
-        "player": {
-          "id": "8121",
-          "name": "Romeo Doubs",
-          "firstName": "Romeo",
-          "lastName": "Doubs",
-          "position": "WR",
-          "team": "NE",
-          "status": "Active",
-          "injuryStatus": "Questionable",
-          "injuryBodyPart": "Shoulder",
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "RWR",
-          "depthChartOrder": 1,
-          "yearsExp": 4,
-          "age": 26
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 8,
-          "teamName": "MatthiasvilleMagic",
-          "displayName": "MatthiasvilleMagic",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "reserve"
-        }
-      },
-      {
-        "count": 74808,
+        "count": 101760,
         "player": {
           "id": "1479",
           "name": "Keenan Allen",
@@ -16237,38 +16273,7 @@
         }
       },
       {
-        "count": 71196,
-        "player": {
-          "id": "12499",
-          "name": "Elic Ayomanor",
-          "firstName": "Elic",
-          "lastName": "Ayomanor",
-          "position": "WR",
-          "team": "TEN",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "LWR",
-          "depthChartOrder": 2,
-          "yearsExp": 1,
-          "age": 23
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 8,
-          "teamName": "MatthiasvilleMagic",
-          "displayName": "MatthiasvilleMagic",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 67998,
+        "count": 95557,
         "player": {
           "id": "13322",
           "name": "Sam Roush",
@@ -16299,7 +16304,7 @@
         }
       },
       {
-        "count": 67263,
+        "count": 90804,
         "player": {
           "id": "11834",
           "name": "Devaughn Vele",
@@ -16330,62 +16335,7 @@
         }
       },
       {
-        "count": 65259,
-        "player": {
-          "id": "6783",
-          "name": "Jerry Jeudy",
-          "firstName": "Jerry",
-          "lastName": "Jeudy",
-          "position": "WR",
-          "team": "CLE",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "RWR",
-          "depthChartOrder": 3,
-          "yearsExp": 6,
-          "age": 27
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 64650,
-        "player": {
-          "id": "13285",
-          "name": "Malachi Fields",
-          "firstName": "Malachi",
-          "lastName": "Fields",
-          "position": "WR",
-          "team": "NYG",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "RWR",
-          "depthChartOrder": 2,
-          "yearsExp": 0,
-          "age": 23
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 6,
-          "teamName": "Xyz",
-          "displayName": "Xyt",
-          "username": null,
-          "source": "completed_transaction",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 63495,
+        "count": 85779,
         "player": {
           "id": "2359",
           "name": "Ameer Abdullah",
@@ -16409,7 +16359,55 @@
         "ownership": null
       },
       {
-        "count": 60219,
+        "count": 84400,
+        "player": {
+          "id": "6650",
+          "name": "Chase McLaughlin",
+          "firstName": "Chase",
+          "lastName": "McLaughlin",
+          "position": "K",
+          "team": "TB",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "K"
+          ],
+          "depthChartPosition": "K",
+          "depthChartOrder": 1,
+          "yearsExp": 7,
+          "age": 30
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 84312,
+        "player": {
+          "id": "12492",
+          "name": "Pat Bryant",
+          "firstName": "Pat",
+          "lastName": "Bryant",
+          "position": "WR",
+          "team": "DEN",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "SWR",
+          "depthChartOrder": 3,
+          "yearsExp": 1,
+          "age": 23
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 77184,
         "player": {
           "id": "9756",
           "name": "Jordan Addison",
@@ -16440,7 +16438,7 @@
         }
       },
       {
-        "count": 56596,
+        "count": 76812,
         "player": {
           "id": "11557",
           "name": "Joe Milton",
@@ -16471,7 +16469,69 @@
         }
       },
       {
-        "count": 52632,
+        "count": 69375,
+        "player": {
+          "id": "13285",
+          "name": "Malachi Fields",
+          "firstName": "Malachi",
+          "lastName": "Fields",
+          "position": "WR",
+          "team": "NYG",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "RWR",
+          "depthChartOrder": 2,
+          "yearsExp": 0,
+          "age": 23
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 6,
+          "teamName": "Xyz",
+          "displayName": "Xyt",
+          "username": null,
+          "source": "completed_transaction",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 69088,
+        "player": {
+          "id": "12499",
+          "name": "Elic Ayomanor",
+          "firstName": "Elic",
+          "lastName": "Ayomanor",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "LWR",
+          "depthChartOrder": 2,
+          "yearsExp": 1,
+          "age": 23
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 8,
+          "teamName": "MatthiasvilleMagic",
+          "displayName": "MatthiasvilleMagic",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 68928,
         "player": {
           "id": "7812",
           "name": "Simi Fehoko",
@@ -16495,38 +16555,14 @@
         "ownership": null
       },
       {
-        "count": 51640,
+        "count": 66804,
         "player": {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "firstName": "Pat",
-          "lastName": "Bryant",
-          "position": "WR",
-          "team": "DEN",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "SWR",
-          "depthChartOrder": 3,
-          "yearsExp": 1,
-          "age": 23
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 46136,
-        "player": {
-          "id": "6650",
-          "name": "Chase McLaughlin",
-          "firstName": "Chase",
-          "lastName": "McLaughlin",
+          "id": "13545",
+          "name": "Trey Smack",
+          "firstName": "Trey",
+          "lastName": "Smack",
           "position": "K",
-          "team": "TB",
+          "team": "GB",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
@@ -16536,14 +16572,60 @@
           ],
           "depthChartPosition": "K",
           "depthChartOrder": 1,
-          "yearsExp": 7,
-          "age": 30
+          "yearsExp": 0,
+          "age": 23
         },
         "unrosteredInLeague": true,
         "ownership": null
       },
       {
-        "count": 46060,
+        "count": 66681,
+        "player": {
+          "id": "DET",
+          "name": "DET D/ST",
+          "position": "DEF",
+          "team": "DET",
+          "status": "Active",
+          "injuryStatus": null,
+          "fantasyPositions": [
+            "DEF"
+          ]
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 6,
+          "teamName": "Xyz",
+          "displayName": "Xyt",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "starter"
+        }
+      },
+      {
+        "count": 65912,
+        "player": {
+          "id": "WAS",
+          "name": "WAS D/ST",
+          "position": "DEF",
+          "team": "WAS",
+          "status": "Active",
+          "injuryStatus": null,
+          "fantasyPositions": [
+            "DEF"
+          ]
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 1,
+          "teamName": "Chase & Pray",
+          "displayName": "EliHoF",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "starter"
+        }
+      },
+      {
+        "count": 62028,
         "player": {
           "id": "13299",
           "name": "Nate Boerkircher",
@@ -16567,31 +16649,7 @@
         "ownership": null
       },
       {
-        "count": 42186,
-        "player": {
-          "id": "4039",
-          "name": "Cooper Kupp",
-          "firstName": "Cooper",
-          "lastName": "Kupp",
-          "position": "WR",
-          "team": "SEA",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "SWR",
-          "depthChartOrder": 2,
-          "yearsExp": 9,
-          "age": 33
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 42105,
+        "count": 61607,
         "player": {
           "id": "7553",
           "name": "Kyle Pitts Sr.",
@@ -16622,31 +16680,7 @@
         }
       },
       {
-        "count": 40912,
-        "player": {
-          "id": "12524",
-          "name": "Shedeur Sanders",
-          "firstName": "Shedeur",
-          "lastName": "Sanders",
-          "position": "QB",
-          "team": "CLE",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "QB"
-          ],
-          "depthChartPosition": "QB",
-          "depthChartOrder": 1,
-          "yearsExp": 1,
-          "age": 24
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 39424,
+        "count": 56966,
         "player": {
           "id": "12502",
           "name": "Gunnar Helm",
@@ -16670,31 +16704,7 @@
         "ownership": null
       },
       {
-        "count": 38696,
-        "player": {
-          "id": "9225",
-          "name": "Tank Bigsby",
-          "firstName": "Tank",
-          "lastName": "Bigsby",
-          "position": "RB",
-          "team": "PHI",
-          "status": "Inactive",
-          "injuryStatus": "IR",
-          "injuryBodyPart": "Abdomen",
-          "injuryNotes": "Surgery",
-          "fantasyPositions": [
-            "RB"
-          ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 4,
-          "yearsExp": 3,
-          "age": 24
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 37804,
+        "count": 56928,
         "player": {
           "id": "4663",
           "name": "Austin Ekeler",
@@ -16725,335 +16735,7 @@
         }
       },
       {
-        "count": 35982,
-        "player": {
-          "id": "4943",
-          "name": "Sam Darnold",
-          "firstName": "Sam",
-          "lastName": "Darnold",
-          "position": "QB",
-          "team": "SEA",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "QB"
-          ],
-          "depthChartPosition": "QB",
-          "depthChartOrder": 1,
-          "yearsExp": 8,
-          "age": 29
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 12,
-          "teamName": "LastrupMudDogs",
-          "displayName": "LastrupMudDogs",
-          "username": null,
-          "source": "completed_transaction",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 35370,
-        "player": {
-          "id": "DET",
-          "name": "DET D/ST",
-          "position": "DEF",
-          "team": "DET",
-          "status": "Active",
-          "injuryStatus": null,
-          "fantasyPositions": [
-            "DEF"
-          ]
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 6,
-          "teamName": "Xyz",
-          "displayName": "Xyt",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "starter"
-        }
-      },
-      {
-        "count": 35210,
-        "player": {
-          "id": "WAS",
-          "name": "WAS D/ST",
-          "position": "DEF",
-          "team": "WAS",
-          "status": "Active",
-          "injuryStatus": null,
-          "fantasyPositions": [
-            "DEF"
-          ]
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 1,
-          "teamName": "Chase & Pray",
-          "displayName": "EliHoF",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "starter"
-        }
-      },
-      {
-        "count": 33352,
-        "player": {
-          "id": "13545",
-          "name": "Trey Smack",
-          "firstName": "Trey",
-          "lastName": "Smack",
-          "position": "K",
-          "team": "GB",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "K"
-          ],
-          "depthChartPosition": "K",
-          "depthChartOrder": 1,
-          "yearsExp": 0,
-          "age": 23
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 32535,
-        "player": {
-          "id": "1339",
-          "name": "Zach Ertz",
-          "firstName": "Zach",
-          "lastName": "Ertz",
-          "position": "TE",
-          "team": "PHI",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "TE"
-          ],
-          "depthChartPosition": "TE",
-          "depthChartOrder": 2,
-          "yearsExp": 13,
-          "age": 36
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 32076,
-        "player": {
-          "id": "12489",
-          "name": "RJ Harvey",
-          "firstName": "RJ",
-          "lastName": "Harvey",
-          "position": "RB",
-          "team": "DEN",
-          "status": "Active",
-          "injuryStatus": "Questionable",
-          "injuryBodyPart": "Knee",
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "RB"
-          ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 2,
-          "yearsExp": 1,
-          "age": 25
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 4,
-          "teamName": "Ragenus",
-          "displayName": "Ragenus",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "reserve"
-        }
-      },
-      {
-        "count": 31744,
-        "player": {
-          "id": "11562",
-          "name": "Spencer Rattler",
-          "firstName": "Spencer",
-          "lastName": "Rattler",
-          "position": "QB",
-          "team": "NO",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "QB"
-          ],
-          "depthChartPosition": "QB",
-          "depthChartOrder": 1,
-          "yearsExp": 2,
-          "age": 26
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 30876,
-        "player": {
-          "id": "4147",
-          "name": "Samaje Perine",
-          "firstName": "Samaje",
-          "lastName": "Perine",
-          "position": "RB",
-          "team": "CIN",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "RB"
-          ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 2,
-          "yearsExp": 9,
-          "age": 31
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 2,
-          "teamName": "Buckys Backfield",
-          "displayName": "NewYorkMetts",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "starter"
-        }
-      },
-      {
-        "count": 29505,
-        "player": {
-          "id": "12469",
-          "name": "Dylan Sampson",
-          "firstName": "Dylan",
-          "lastName": "Sampson",
-          "position": "RB",
-          "team": "CLE",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "RB"
-          ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 2,
-          "yearsExp": 1,
-          "age": 22
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 3,
-          "teamName": "MeniskusFC",
-          "displayName": "MeniskusFC",
-          "username": null,
-          "source": "completed_transaction",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 29344,
-        "player": {
-          "id": "13603",
-          "name": "Gregory Desrosiers Jr.",
-          "firstName": "Gregory",
-          "lastName": "Desrosiers Jr.",
-          "position": "RB",
-          "team": "NYG",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "RB"
-          ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 2,
-          "yearsExp": 0,
-          "age": 25
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 27207,
-        "player": {
-          "id": "8134",
-          "name": "Khalil Shakir",
-          "firstName": "Khalil",
-          "lastName": "Shakir",
-          "position": "WR",
-          "team": "BUF",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "SWR",
-          "depthChartOrder": 2,
-          "yearsExp": 4,
-          "age": 26
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 10,
-          "teamName": "Polk High 33",
-          "displayName": "nibra180",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 26202,
-        "player": {
-          "id": "5947",
-          "name": "Jakobi Meyers",
-          "firstName": "Jakobi",
-          "lastName": "Meyers",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "RWR",
-          "depthChartOrder": 1,
-          "yearsExp": 7,
-          "age": 30
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 10,
-          "teamName": "Polk High 33",
-          "displayName": "nibra180",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 25990,
+        "count": 50705,
         "player": {
           "id": "2747",
           "name": "Jason Myers",
@@ -17084,14 +16766,203 @@
         }
       },
       {
-        "count": 23506,
+        "count": 49096,
         "player": {
-          "id": "13394",
-          "name": "Josh Cameron",
-          "firstName": "Josh",
-          "lastName": "Cameron",
+          "id": "12524",
+          "name": "Shedeur Sanders",
+          "firstName": "Shedeur",
+          "lastName": "Sanders",
+          "position": "QB",
+          "team": "CLE",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "QB"
+          ],
+          "depthChartPosition": "QB",
+          "depthChartOrder": 1,
+          "yearsExp": 1,
+          "age": 24
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 48726,
+        "player": {
+          "id": "1339",
+          "name": "Zach Ertz",
+          "firstName": "Zach",
+          "lastName": "Ertz",
+          "position": "TE",
+          "team": "PHI",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "TE"
+          ],
+          "depthChartPosition": "TE",
+          "depthChartOrder": 2,
+          "yearsExp": 13,
+          "age": 36
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 45828,
+        "player": {
+          "id": "4943",
+          "name": "Sam Darnold",
+          "firstName": "Sam",
+          "lastName": "Darnold",
+          "position": "QB",
+          "team": "SEA",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "QB"
+          ],
+          "depthChartPosition": "QB",
+          "depthChartOrder": 1,
+          "yearsExp": 8,
+          "age": 29
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 12,
+          "teamName": "LastrupMudDogs",
+          "displayName": "LastrupMudDogs",
+          "username": null,
+          "source": "completed_transaction",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 42748,
+        "player": {
+          "id": "12489",
+          "name": "RJ Harvey",
+          "firstName": "RJ",
+          "lastName": "Harvey",
+          "position": "RB",
+          "team": "DEN",
+          "status": "Active",
+          "injuryStatus": "Questionable",
+          "injuryBodyPart": "Knee",
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "RB"
+          ],
+          "depthChartPosition": "RB",
+          "depthChartOrder": 2,
+          "yearsExp": 1,
+          "age": 25
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 4,
+          "teamName": "Ragenus",
+          "displayName": "Ragenus",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "reserve"
+        }
+      },
+      {
+        "count": 42536,
+        "player": {
+          "id": "11562",
+          "name": "Spencer Rattler",
+          "firstName": "Spencer",
+          "lastName": "Rattler",
+          "position": "QB",
+          "team": "NO",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "QB"
+          ],
+          "depthChartPosition": "QB",
+          "depthChartOrder": 1,
+          "yearsExp": 2,
+          "age": 26
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 42272,
+        "player": {
+          "id": "4147",
+          "name": "Samaje Perine",
+          "firstName": "Samaje",
+          "lastName": "Perine",
+          "position": "RB",
+          "team": "CIN",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "RB"
+          ],
+          "depthChartPosition": "RB",
+          "depthChartOrder": 2,
+          "yearsExp": 9,
+          "age": 31
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 2,
+          "teamName": "Buckys Backfield",
+          "displayName": "NewYorkMetts",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "starter"
+        }
+      },
+      {
+        "count": 40752,
+        "player": {
+          "id": "13603",
+          "name": "Gregory Desrosiers Jr.",
+          "firstName": "Gregory",
+          "lastName": "Desrosiers Jr.",
+          "position": "RB",
+          "team": "NYG",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "RB"
+          ],
+          "depthChartPosition": "RB",
+          "depthChartOrder": 2,
+          "yearsExp": 0,
+          "age": 25
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 40140,
+        "player": {
+          "id": "8134",
+          "name": "Khalil Shakir",
+          "firstName": "Khalil",
+          "lastName": "Shakir",
           "position": "WR",
-          "team": "JAX",
+          "team": "BUF",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
@@ -17101,21 +16972,52 @@
           ],
           "depthChartPosition": "SWR",
           "depthChartOrder": 2,
-          "yearsExp": 0,
-          "age": 23
+          "yearsExp": 4,
+          "age": 26
         },
         "unrosteredInLeague": false,
         "ownership": {
-          "rosterId": 5,
-          "teamName": "Gronbraunski",
-          "displayName": "Gronbraunski",
+          "rosterId": 10,
+          "teamName": "Polk High 33",
+          "displayName": "nibra180",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 39860,
+        "player": {
+          "id": "12469",
+          "name": "Dylan Sampson",
+          "firstName": "Dylan",
+          "lastName": "Sampson",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "RB"
+          ],
+          "depthChartPosition": "RB",
+          "depthChartOrder": 2,
+          "yearsExp": 1,
+          "age": 22
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 3,
+          "teamName": "MeniskusFC",
+          "displayName": "MeniskusFC",
           "username": null,
           "source": "completed_transaction",
           "slot": "bench"
         }
       },
       {
-        "count": 23330,
+        "count": 37805,
         "player": {
           "id": "TB",
           "name": "TB D/ST",
@@ -17138,38 +17040,38 @@
         }
       },
       {
-        "count": 22680,
+        "count": 37593,
         "player": {
-          "id": "12533",
-          "name": "Jacory Croskey-Merritt",
-          "firstName": "Jacory",
-          "lastName": "Croskey-Merritt",
-          "position": "RB",
-          "team": "WAS",
+          "id": "2505",
+          "name": "Darren Waller",
+          "firstName": "Darren",
+          "lastName": "Waller",
+          "position": "TE",
+          "team": "CAR",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
           "injuryNotes": null,
           "fantasyPositions": [
-            "RB"
+            "TE"
           ],
-          "depthChartPosition": "RB",
+          "depthChartPosition": "TE",
           "depthChartOrder": 1,
-          "yearsExp": 1,
-          "age": 25
+          "yearsExp": 11,
+          "age": 34
         },
         "unrosteredInLeague": false,
         "ownership": {
-          "rosterId": 11,
-          "teamName": "👨🏿‍🦲🐑🐉",
-          "displayName": "MrInterception",
+          "rosterId": 6,
+          "teamName": "Xyz",
+          "displayName": "Xyt",
           "username": null,
           "source": "roster_endpoint",
           "slot": "starter"
         }
       },
       {
-        "count": 22347,
+        "count": 35640,
         "player": {
           "id": "11637",
           "name": "Keon Coleman",
@@ -17200,38 +17102,164 @@
         }
       },
       {
-        "count": 22230,
+        "count": 33887,
         "player": {
-          "id": "2505",
-          "name": "Darren Waller",
-          "firstName": "Darren",
-          "lastName": "Waller",
-          "position": "TE",
-          "team": "CAR",
+          "id": "9225",
+          "name": "Tank Bigsby",
+          "firstName": "Tank",
+          "lastName": "Bigsby",
+          "position": "RB",
+          "team": "PHI",
+          "status": "Inactive",
+          "injuryStatus": "IR",
+          "injuryBodyPart": "Abdomen",
+          "injuryNotes": "Surgery",
+          "fantasyPositions": [
+            "RB"
+          ],
+          "depthChartPosition": "RB",
+          "depthChartOrder": 4,
+          "yearsExp": 3,
+          "age": 24
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 33348,
+        "player": {
+          "id": "5947",
+          "name": "Jakobi Meyers",
+          "firstName": "Jakobi",
+          "lastName": "Meyers",
+          "position": "WR",
+          "team": "JAX",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
           "injuryNotes": null,
           "fantasyPositions": [
-            "TE"
+            "WR"
           ],
-          "depthChartPosition": "TE",
+          "depthChartPosition": "RWR",
           "depthChartOrder": 1,
-          "yearsExp": 11,
-          "age": 34
+          "yearsExp": 7,
+          "age": 30
         },
         "unrosteredInLeague": false,
         "ownership": {
-          "rosterId": 6,
-          "teamName": "Xyz",
-          "displayName": "Xyt",
+          "rosterId": 10,
+          "teamName": "Polk High 33",
+          "displayName": "nibra180",
           "username": null,
           "source": "roster_endpoint",
           "slot": "starter"
         }
       },
       {
-        "count": 21745,
+        "count": 32608,
+        "player": {
+          "id": "ARI",
+          "name": "ARI D/ST",
+          "position": "DEF",
+          "team": "ARI",
+          "status": "Active",
+          "injuryStatus": null,
+          "fantasyPositions": [
+            "DEF"
+          ]
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 30728,
+        "player": {
+          "id": "11783",
+          "name": "Ryan Flournoy",
+          "firstName": "Ryan",
+          "lastName": "Flournoy",
+          "position": "WR",
+          "team": "DAL",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "SWR",
+          "depthChartOrder": 3,
+          "yearsExp": 2,
+          "age": 27
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 10,
+          "teamName": "Polk High 33",
+          "displayName": "nibra180",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "starter"
+        }
+      },
+      {
+        "count": 30555,
+        "player": {
+          "id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "firstName": "Jacory",
+          "lastName": "Croskey-Merritt",
+          "position": "RB",
+          "team": "WAS",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "RB"
+          ],
+          "depthChartPosition": "RB",
+          "depthChartOrder": 1,
+          "yearsExp": 1,
+          "age": 25
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 11,
+          "teamName": "👨🏿‍🦲🐑🐉",
+          "displayName": "MrInterception",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "starter"
+        }
+      },
+      {
+        "count": 29280,
+        "player": {
+          "id": "4037",
+          "name": "Chris Godwin Jr.",
+          "firstName": "Chris",
+          "lastName": "Godwin Jr.",
+          "position": "WR",
+          "team": "TB",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "SWR",
+          "depthChartOrder": 2,
+          "yearsExp": 9,
+          "age": 30
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 29240,
         "player": {
           "id": "8132",
           "name": "Tyler Allgeier",
@@ -17262,24 +17290,24 @@
         }
       },
       {
-        "count": 20152,
+        "count": 28232,
         "player": {
-          "id": "11783",
-          "name": "Ryan Flournoy",
-          "firstName": "Ryan",
-          "lastName": "Flournoy",
-          "position": "WR",
-          "team": "DAL",
+          "id": "11539",
+          "name": "Jake Bates",
+          "firstName": "Jake",
+          "lastName": "Bates",
+          "position": "K",
+          "team": "DET",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
           "injuryNotes": null,
           "fantasyPositions": [
-            "WR"
+            "K"
           ],
-          "depthChartPosition": "SWR",
-          "depthChartOrder": 3,
-          "yearsExp": 2,
+          "depthChartPosition": "K",
+          "depthChartOrder": 1,
+          "yearsExp": 3,
           "age": 27
         },
         "unrosteredInLeague": false,
@@ -17293,14 +17321,45 @@
         }
       },
       {
-        "count": 19788,
+        "count": 28224,
         "player": {
-          "id": "4037",
-          "name": "Chris Godwin Jr.",
-          "firstName": "Chris",
-          "lastName": "Godwin Jr.",
+          "id": "3214",
+          "name": "Hunter Henry",
+          "firstName": "Hunter",
+          "lastName": "Henry",
+          "position": "TE",
+          "team": "NE",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "TE"
+          ],
+          "depthChartPosition": "TE",
+          "depthChartOrder": 1,
+          "yearsExp": 10,
+          "age": 31
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 9,
+          "teamName": "ParosPower",
+          "displayName": "ParosPower",
+          "username": null,
+          "source": "completed_transaction",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 28146,
+        "player": {
+          "id": "13394",
+          "name": "Josh Cameron",
+          "firstName": "Josh",
+          "lastName": "Cameron",
           "position": "WR",
-          "team": "TB",
+          "team": "JAX",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
@@ -17310,87 +17369,23 @@
           ],
           "depthChartPosition": "SWR",
           "depthChartOrder": 2,
-          "yearsExp": 9,
-          "age": 30
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 19200,
-        "player": {
-          "id": "ARI",
-          "name": "ARI D/ST",
-          "position": "DEF",
-          "team": "ARI",
-          "status": "Active",
-          "injuryStatus": null,
-          "fantasyPositions": [
-            "DEF"
-          ]
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 19020,
-        "player": {
-          "id": "11563",
-          "name": "Bo Nix",
-          "firstName": "Bo",
-          "lastName": "Nix",
-          "position": "QB",
-          "team": "DEN",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "QB"
-          ],
-          "depthChartPosition": "QB",
-          "depthChartOrder": 1,
-          "yearsExp": 2,
-          "age": 26
+          "yearsExp": 0,
+          "age": 23
         },
         "unrosteredInLeague": false,
         "ownership": {
-          "rosterId": 7,
-          "teamName": "Windhorst Monkeys",
-          "displayName": "Bernd3",
+          "rosterId": 5,
+          "teamName": "Gronbraunski",
+          "displayName": "Gronbraunski",
           "username": null,
-          "source": "roster_endpoint",
+          "source": "completed_transaction",
           "slot": "bench"
         }
-      },
-      {
-        "count": 18482,
-        "player": {
-          "id": "11648",
-          "name": "Kedon Slovis",
-          "firstName": "Kedon",
-          "lastName": "Slovis",
-          "position": "QB",
-          "team": "ARI",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "QB"
-          ],
-          "depthChartPosition": "QB",
-          "depthChartOrder": 1,
-          "yearsExp": 2,
-          "age": 25
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
       }
     ],
     "drops": [
       {
-        "count": 935244,
+        "count": 1185687,
         "player": {
           "id": "13286",
           "name": "Jadarian Price",
@@ -17414,7 +17409,7 @@
         "ownership": null
       },
       {
-        "count": 463023,
+        "count": 575208,
         "player": {
           "id": "12540",
           "name": "Chimere Dike",
@@ -17430,7 +17425,7 @@
             "WR"
           ],
           "depthChartPosition": null,
-          "depthChartOrder": 7,
+          "depthChartOrder": 9,
           "yearsExp": 1,
           "age": 24
         },
@@ -17445,7 +17440,7 @@
         }
       },
       {
-        "count": 115164,
+        "count": 158130,
         "player": {
           "id": "9480",
           "name": "Brenton Strange",
@@ -17469,7 +17464,7 @@
         "ownership": null
       },
       {
-        "count": 62136,
+        "count": 88816,
         "player": {
           "id": "7567",
           "name": "Kenny Gainwell",
@@ -17500,7 +17495,7 @@
         }
       },
       {
-        "count": 56344,
+        "count": 85576,
         "player": {
           "id": "11610",
           "name": "Malik Washington",
@@ -17524,7 +17519,7 @@
         "ownership": null
       },
       {
-        "count": 52209,
+        "count": 79353,
         "player": {
           "id": "9482",
           "name": "Michael Mayer",
@@ -17555,7 +17550,7 @@
         }
       },
       {
-        "count": 50968,
+        "count": 78752,
         "player": {
           "id": "4017",
           "name": "Deshaun Watson",
@@ -17579,7 +17574,7 @@
         "ownership": null
       },
       {
-        "count": 50568,
+        "count": 74568,
         "player": {
           "id": "12545",
           "name": "Tyler Shough",
@@ -17603,7 +17598,38 @@
         "ownership": null
       },
       {
-        "count": 48576,
+        "count": 74320,
+        "player": {
+          "id": "8121",
+          "name": "Romeo Doubs",
+          "firstName": "Romeo",
+          "lastName": "Doubs",
+          "position": "WR",
+          "team": "NE",
+          "status": "Active",
+          "injuryStatus": "Questionable",
+          "injuryBodyPart": "Shoulder",
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "RWR",
+          "depthChartOrder": 1,
+          "yearsExp": 4,
+          "age": 26
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 8,
+          "teamName": "MatthiasvilleMagic",
+          "displayName": "MatthiasvilleMagic",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 70976,
         "player": {
           "id": "4035",
           "name": "Alvin Kamara",
@@ -17634,7 +17660,23 @@
         }
       },
       {
-        "count": 46844,
+        "count": 68382,
+        "player": {
+          "id": "JAX",
+          "name": "JAX D/ST",
+          "position": "DEF",
+          "team": "JAX",
+          "status": "Active",
+          "injuryStatus": null,
+          "fantasyPositions": [
+            "DEF"
+          ]
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 67851,
         "player": {
           "id": "10218",
           "name": "Xavier Hutchinson",
@@ -17665,47 +17707,7 @@
         }
       },
       {
-        "count": 43353,
-        "player": {
-          "id": "9506",
-          "name": "Sean Tucker",
-          "firstName": "Sean",
-          "lastName": "Tucker",
-          "position": "RB",
-          "team": "TB",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "RB"
-          ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 2,
-          "yearsExp": 3,
-          "age": 25
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 42948,
-        "player": {
-          "id": "JAX",
-          "name": "JAX D/ST",
-          "position": "DEF",
-          "team": "JAX",
-          "status": "Active",
-          "injuryStatus": null,
-          "fantasyPositions": [
-            "DEF"
-          ]
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 41232,
+        "count": 58488,
         "player": {
           "id": "11783",
           "name": "Ryan Flournoy",
@@ -17736,31 +17738,7 @@
         }
       },
       {
-        "count": 36930,
-        "player": {
-          "id": "12491",
-          "name": "Corey Kiner",
-          "firstName": "Corey",
-          "lastName": "Kiner",
-          "position": "RB",
-          "team": "NE",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "RB"
-          ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 2,
-          "yearsExp": 1,
-          "age": 24
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 36909,
+        "count": 57213,
         "player": {
           "id": "2505",
           "name": "Darren Waller",
@@ -17791,38 +17769,31 @@
         }
       },
       {
-        "count": 35912,
+        "count": 54972,
         "player": {
-          "id": "8121",
-          "name": "Romeo Doubs",
-          "firstName": "Romeo",
-          "lastName": "Doubs",
-          "position": "WR",
-          "team": "NE",
+          "id": "9506",
+          "name": "Sean Tucker",
+          "firstName": "Sean",
+          "lastName": "Tucker",
+          "position": "RB",
+          "team": "TB",
           "status": "Active",
-          "injuryStatus": "Questionable",
-          "injuryBodyPart": "Shoulder",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
           "injuryNotes": null,
           "fantasyPositions": [
-            "WR"
+            "RB"
           ],
-          "depthChartPosition": "RWR",
-          "depthChartOrder": 1,
-          "yearsExp": 4,
-          "age": 26
+          "depthChartPosition": "RB",
+          "depthChartOrder": 2,
+          "yearsExp": 3,
+          "age": 25
         },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 8,
-          "teamName": "MatthiasvilleMagic",
-          "displayName": "MatthiasvilleMagic",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "reserve"
-        }
+        "unrosteredInLeague": true,
+        "ownership": null
       },
       {
-        "count": 35703,
+        "count": 54801,
         "player": {
           "id": "5012",
           "name": "Mark Andrews",
@@ -17853,7 +17824,31 @@
         }
       },
       {
-        "count": 34688,
+        "count": 53040,
+        "player": {
+          "id": "12491",
+          "name": "Corey Kiner",
+          "firstName": "Corey",
+          "lastName": "Kiner",
+          "position": "RB",
+          "team": "NE",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "RB"
+          ],
+          "depthChartPosition": "RB",
+          "depthChartOrder": 2,
+          "yearsExp": 1,
+          "age": 24
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 49232,
         "player": {
           "id": "13276",
           "name": "Omar Cooper Jr.",
@@ -17884,7 +17879,31 @@
         }
       },
       {
-        "count": 33635,
+        "count": 48300,
+        "player": {
+          "id": "6083",
+          "name": "Matt Gay",
+          "firstName": "Matt",
+          "lastName": "Gay",
+          "position": "K",
+          "team": "LV",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "K"
+          ],
+          "depthChartPosition": "K",
+          "depthChartOrder": 1,
+          "yearsExp": 7,
+          "age": 32
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 47621,
         "player": {
           "id": "13322",
           "name": "Sam Roush",
@@ -17915,38 +17934,7 @@
         }
       },
       {
-        "count": 31797,
-        "player": {
-          "id": "6130",
-          "name": "Devin Singletary",
-          "firstName": "Devin",
-          "lastName": "Singletary",
-          "position": "RB",
-          "team": "NYG",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "RB"
-          ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 1,
-          "yearsExp": 7,
-          "age": 29
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 5,
-          "teamName": "Gronbraunski",
-          "displayName": "Gronbraunski",
-          "username": null,
-          "source": "completed_transaction",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 30752,
+        "count": 44176,
         "player": {
           "id": "13424",
           "name": "Seth McGowan",
@@ -17970,7 +17958,7 @@
         "ownership": null
       },
       {
-        "count": 30591,
+        "count": 43695,
         "player": {
           "id": "5995",
           "name": "Justice Hill",
@@ -18001,25 +17989,17 @@
         }
       },
       {
-        "count": 29552,
+        "count": 43659,
         "player": {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "firstName": "Caleb",
-          "lastName": "Douglas",
-          "position": "WR",
-          "team": "MIA",
+          "id": "WAS",
+          "name": "WAS D/ST",
+          "position": "DEF",
+          "team": "WAS",
           "status": "Active",
           "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
           "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "RWR",
-          "depthChartOrder": 1,
-          "yearsExp": 0,
-          "age": 23
+            "DEF"
+          ]
         },
         "unrosteredInLeague": false,
         "ownership": {
@@ -18028,11 +18008,11 @@
           "displayName": "EliHoF",
           "username": null,
           "source": "roster_endpoint",
-          "slot": "bench"
+          "slot": "starter"
         }
       },
       {
-        "count": 28344,
+        "count": 42240,
         "player": {
           "id": "10213",
           "name": "Tre Tucker",
@@ -18063,171 +18043,7 @@
         }
       },
       {
-        "count": 28161,
-        "player": {
-          "id": "12718",
-          "name": "Konata Mumpfield",
-          "firstName": "Konata",
-          "lastName": "Mumpfield",
-          "position": "WR",
-          "team": "LAR",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "SWR",
-          "depthChartOrder": 1,
-          "yearsExp": 1,
-          "age": 24
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 5,
-          "teamName": "Gronbraunski",
-          "displayName": "Gronbraunski",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 27816,
-        "player": {
-          "id": "9502",
-          "name": "Tank Dell",
-          "firstName": "Tank",
-          "lastName": "Dell",
-          "position": "WR",
-          "team": "HOU",
-          "status": "Active",
-          "injuryStatus": "Questionable",
-          "injuryBodyPart": "Shoulder",
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "RWR",
-          "depthChartOrder": 2,
-          "yearsExp": 3,
-          "age": 27
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 2,
-          "teamName": "Buckys Backfield",
-          "displayName": "NewYorkMetts",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 27720,
-        "player": {
-          "id": "11630",
-          "name": "Roman Wilson",
-          "firstName": "Roman",
-          "lastName": "Wilson",
-          "position": "WR",
-          "team": "PIT",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "SWR",
-          "depthChartOrder": 4,
-          "yearsExp": 2,
-          "age": 25
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 27517,
-        "player": {
-          "id": "WAS",
-          "name": "WAS D/ST",
-          "position": "DEF",
-          "team": "WAS",
-          "status": "Active",
-          "injuryStatus": null,
-          "fantasyPositions": [
-            "DEF"
-          ]
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 1,
-          "teamName": "Chase & Pray",
-          "displayName": "EliHoF",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "starter"
-        }
-      },
-      {
-        "count": 27216,
-        "player": {
-          "id": "11625",
-          "name": "Adonai Mitchell",
-          "firstName": "Adonai",
-          "lastName": "Mitchell",
-          "position": "WR",
-          "team": "NYJ",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "RWR",
-          "depthChartOrder": 2,
-          "yearsExp": 2,
-          "age": 24
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 7,
-          "teamName": "Windhorst Monkeys",
-          "displayName": "Bernd3",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 26946,
-        "player": {
-          "id": "12773",
-          "name": "DJ Uiagalelei",
-          "firstName": "DJ",
-          "lastName": "Uiagalelei",
-          "position": "QB",
-          "team": "LAC",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "QB"
-          ],
-          "depthChartPosition": "QB",
-          "depthChartOrder": 4,
-          "yearsExp": 1,
-          "age": 25
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 26829,
+        "count": 41256,
         "player": {
           "id": "5045",
           "name": "Courtland Sutton",
@@ -18258,31 +18074,164 @@
         }
       },
       {
-        "count": 26250,
+        "count": 41088,
         "player": {
-          "id": "6083",
-          "name": "Matt Gay",
-          "firstName": "Matt",
-          "lastName": "Gay",
-          "position": "K",
-          "team": "LV",
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "firstName": "Caleb",
+          "lastName": "Douglas",
+          "position": "WR",
+          "team": "MIA",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
           "injuryNotes": null,
           "fantasyPositions": [
-            "K"
+            "WR"
           ],
-          "depthChartPosition": "K",
+          "depthChartPosition": "RWR",
+          "depthChartOrder": 1,
+          "yearsExp": 0,
+          "age": 23
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 1,
+          "teamName": "Chase & Pray",
+          "displayName": "EliHoF",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 41013,
+        "player": {
+          "id": "6130",
+          "name": "Devin Singletary",
+          "firstName": "Devin",
+          "lastName": "Singletary",
+          "position": "RB",
+          "team": "NYG",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "RB"
+          ],
+          "depthChartPosition": "RB",
           "depthChartOrder": 1,
           "yearsExp": 7,
-          "age": 32
+          "age": 29
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 5,
+          "teamName": "Gronbraunski",
+          "displayName": "Gronbraunski",
+          "username": null,
+          "source": "completed_transaction",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 40575,
+        "player": {
+          "id": "8110",
+          "name": "Jake Ferguson",
+          "firstName": "Jake",
+          "lastName": "Ferguson",
+          "position": "TE",
+          "team": "DAL",
+          "status": "Active",
+          "injuryStatus": "Out",
+          "injuryBodyPart": "Knee",
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "TE"
+          ],
+          "depthChartPosition": "TE",
+          "depthChartOrder": 4,
+          "yearsExp": 4,
+          "age": 27
         },
         "unrosteredInLeague": true,
         "ownership": null
       },
       {
-        "count": 25920,
+        "count": 39834,
+        "player": {
+          "id": "11630",
+          "name": "Roman Wilson",
+          "firstName": "Roman",
+          "lastName": "Wilson",
+          "position": "WR",
+          "team": "PIT",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "SWR",
+          "depthChartOrder": 4,
+          "yearsExp": 2,
+          "age": 25
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 39800,
+        "player": {
+          "id": "11625",
+          "name": "Adonai Mitchell",
+          "firstName": "Adonai",
+          "lastName": "Mitchell",
+          "position": "WR",
+          "team": "NYJ",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "RWR",
+          "depthChartOrder": 2,
+          "yearsExp": 2,
+          "age": 24
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 7,
+          "teamName": "Windhorst Monkeys",
+          "displayName": "Bernd3",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 39550,
+        "player": {
+          "id": "CLE",
+          "name": "CLE D/ST",
+          "position": "DEF",
+          "team": "CLE",
+          "status": "Active",
+          "injuryStatus": null,
+          "fantasyPositions": [
+            "DEF"
+          ]
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 39447,
         "player": {
           "id": "11435",
           "name": "Emanuel Wilson",
@@ -18313,31 +18262,7 @@
         }
       },
       {
-        "count": 25232,
-        "player": {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "firstName": "Pat",
-          "lastName": "Bryant",
-          "position": "WR",
-          "team": "DEN",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "SWR",
-          "depthChartOrder": 3,
-          "yearsExp": 1,
-          "age": 23
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 24417,
+        "count": 37872,
         "player": {
           "id": "11581",
           "name": "MarShawn Lloyd",
@@ -18361,71 +18286,38 @@
         "ownership": null
       },
       {
-        "count": 24270,
+        "count": 37712,
         "player": {
-          "id": "8110",
-          "name": "Jake Ferguson",
-          "firstName": "Jake",
-          "lastName": "Ferguson",
-          "position": "TE",
-          "team": "DAL",
-          "status": "Active",
-          "injuryStatus": "Out",
-          "injuryBodyPart": "Knee",
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "TE"
-          ],
-          "depthChartPosition": "TE",
-          "depthChartOrder": 4,
-          "yearsExp": 4,
-          "age": 27
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 23499,
-        "player": {
-          "id": "CLE",
-          "name": "CLE D/ST",
-          "position": "DEF",
-          "team": "CLE",
-          "status": "Active",
-          "injuryStatus": null,
-          "fantasyPositions": [
-            "DEF"
-          ]
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 22626,
-        "player": {
-          "id": "6783",
-          "name": "Jerry Jeudy",
-          "firstName": "Jerry",
-          "lastName": "Jeudy",
+          "id": "9502",
+          "name": "Tank Dell",
+          "firstName": "Tank",
+          "lastName": "Dell",
           "position": "WR",
-          "team": "CLE",
+          "team": "HOU",
           "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
+          "injuryStatus": "Questionable",
+          "injuryBodyPart": "Shoulder",
           "injuryNotes": null,
           "fantasyPositions": [
             "WR"
           ],
           "depthChartPosition": "RWR",
-          "depthChartOrder": 3,
-          "yearsExp": 6,
+          "depthChartOrder": 2,
+          "yearsExp": 3,
           "age": 27
         },
-        "unrosteredInLeague": true,
-        "ownership": null
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 2,
+          "teamName": "Buckys Backfield",
+          "displayName": "NewYorkMetts",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "bench"
+        }
       },
       {
-        "count": 21465,
+        "count": 35810,
         "player": {
           "id": "5119",
           "name": "Jason Sanders",
@@ -18449,14 +18341,69 @@
         "ownership": null
       },
       {
-        "count": 21312,
+        "count": 35703,
         "player": {
-          "id": "13269",
-          "name": "Fernando Mendoza",
-          "firstName": "Fernando",
-          "lastName": "Mendoza",
+          "id": "12718",
+          "name": "Konata Mumpfield",
+          "firstName": "Konata",
+          "lastName": "Mumpfield",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "SWR",
+          "depthChartOrder": 1,
+          "yearsExp": 1,
+          "age": 24
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 5,
+          "teamName": "Gronbraunski",
+          "displayName": "Gronbraunski",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "bench"
+        }
+      },
+      {
+        "count": 35651,
+        "player": {
+          "id": "2020",
+          "name": "Cairo Santos",
+          "firstName": "Cairo",
+          "lastName": "Santos",
+          "position": "K",
+          "team": "CHI",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "K"
+          ],
+          "depthChartPosition": "K",
+          "depthChartOrder": 1,
+          "yearsExp": 12,
+          "age": 35
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 35226,
+        "player": {
+          "id": "12773",
+          "name": "DJ Uiagalelei",
+          "firstName": "DJ",
+          "lastName": "Uiagalelei",
           "position": "QB",
-          "team": "LV",
+          "team": "LAC",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
@@ -18465,15 +18412,79 @@
             "QB"
           ],
           "depthChartPosition": "QB",
-          "depthChartOrder": 1,
-          "yearsExp": 0,
+          "depthChartOrder": 4,
+          "yearsExp": 1,
+          "age": 25
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 35196,
+        "player": {
+          "id": "NE",
+          "name": "NE D/ST",
+          "position": "DEF",
+          "team": "NE",
+          "status": "Active",
+          "injuryStatus": null,
+          "fantasyPositions": [
+            "DEF"
+          ]
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 34528,
+        "player": {
+          "id": "12492",
+          "name": "Pat Bryant",
+          "firstName": "Pat",
+          "lastName": "Bryant",
+          "position": "WR",
+          "team": "DEN",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "SWR",
+          "depthChartOrder": 3,
+          "yearsExp": 1,
           "age": 23
         },
         "unrosteredInLeague": true,
         "ownership": null
       },
       {
-        "count": 20748,
+        "count": 33975,
+        "player": {
+          "id": "6783",
+          "name": "Jerry Jeudy",
+          "firstName": "Jerry",
+          "lastName": "Jeudy",
+          "position": "WR",
+          "team": "CLE",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "RWR",
+          "depthChartOrder": 3,
+          "yearsExp": 6,
+          "age": 27
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 33268,
         "player": {
           "id": "96",
           "name": "Aaron Rodgers",
@@ -18497,12 +18508,35 @@
         "ownership": null
       },
       {
-        "count": 20062,
+        "count": 31698,
         "player": {
-          "id": "NE",
-          "name": "NE D/ST",
+          "id": "DET",
+          "name": "DET D/ST",
           "position": "DEF",
-          "team": "NE",
+          "team": "DET",
+          "status": "Active",
+          "injuryStatus": null,
+          "fantasyPositions": [
+            "DEF"
+          ]
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 6,
+          "teamName": "Xyz",
+          "displayName": "Xyt",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "starter"
+        }
+      },
+      {
+        "count": 31136,
+        "player": {
+          "id": "NYG",
+          "name": "NYG D/ST",
+          "position": "DEF",
+          "team": "NYG",
           "status": "Active",
           "injuryStatus": null,
           "fantasyPositions": [
@@ -18513,38 +18547,93 @@
         "ownership": null
       },
       {
-        "count": 19930,
+        "count": 31052,
         "player": {
-          "id": "11577",
-          "name": "Will Shipley",
-          "firstName": "Will",
-          "lastName": "Shipley",
-          "position": "RB",
-          "team": "PHI",
+          "id": "8135",
+          "name": "Treylon Burks",
+          "firstName": "Treylon",
+          "lastName": "Burks",
+          "position": "WR",
+          "team": "WAS",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
           "injuryNotes": null,
           "fantasyPositions": [
-            "RB"
+            "WR"
           ],
-          "depthChartPosition": "RB",
+          "depthChartPosition": "RWR",
           "depthChartOrder": 2,
-          "yearsExp": 2,
-          "age": 24
+          "yearsExp": 4,
+          "age": 26
         },
         "unrosteredInLeague": false,
         "ownership": {
-          "rosterId": 6,
-          "teamName": "Xyz",
-          "displayName": "Xyt",
+          "rosterId": 11,
+          "teamName": "👨🏿‍🦲🐑🐉",
+          "displayName": "MrInterception",
           "username": null,
           "source": "completed_transaction",
           "slot": "bench"
         }
       },
       {
-        "count": 19776,
+        "count": 29336,
+        "player": {
+          "id": "13269",
+          "name": "Fernando Mendoza",
+          "firstName": "Fernando",
+          "lastName": "Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "QB"
+          ],
+          "depthChartPosition": "QB",
+          "depthChartOrder": 1,
+          "yearsExp": 0,
+          "age": 23
+        },
+        "unrosteredInLeague": true,
+        "ownership": null
+      },
+      {
+        "count": 27810,
+        "player": {
+          "id": "11637",
+          "name": "Keon Coleman",
+          "firstName": "Keon",
+          "lastName": "Coleman",
+          "position": "WR",
+          "team": "BUF",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "LWR",
+          "depthChartOrder": 3,
+          "yearsExp": 2,
+          "age": 23
+        },
+        "unrosteredInLeague": false,
+        "ownership": {
+          "rosterId": 7,
+          "teamName": "Windhorst Monkeys",
+          "displayName": "Bernd3",
+          "username": null,
+          "source": "roster_endpoint",
+          "slot": "starter"
+        }
+      },
+      {
+        "count": 27280,
         "player": {
           "id": "13281",
           "name": "Jordyn Tyson",
@@ -18575,116 +18664,38 @@
         }
       },
       {
-        "count": 19611,
+        "count": 27072,
         "player": {
-          "id": "DET",
-          "name": "DET D/ST",
-          "position": "DEF",
-          "team": "DET",
+          "id": "12617",
+          "name": "Demetrius Knight Jr.",
+          "firstName": "Demetrius",
+          "lastName": "Knight Jr.",
+          "position": "LB",
+          "team": "CIN",
           "status": "Active",
-          "injuryStatus": null,
-          "fantasyPositions": [
-            "DEF"
-          ]
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 6,
-          "teamName": "Xyz",
-          "displayName": "Xyt",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "starter"
-        }
-      },
-      {
-        "count": 19521,
-        "player": {
-          "id": "13337",
-          "name": "Emmett Johnson",
-          "firstName": "Emmett",
-          "lastName": "Johnson",
-          "position": "RB",
-          "team": "KC",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
+          "injuryStatus": "Out",
+          "injuryBodyPart": "Knee",
           "injuryNotes": null,
           "fantasyPositions": [
-            "RB"
+            "LB"
           ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 2,
-          "yearsExp": 0,
-          "age": 23
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 4,
-          "teamName": "Ragenus",
-          "displayName": "Ragenus",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 19313,
-        "player": {
-          "id": "2020",
-          "name": "Cairo Santos",
-          "firstName": "Cairo",
-          "lastName": "Santos",
-          "position": "K",
-          "team": "CHI",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "K"
-          ],
-          "depthChartPosition": "K",
+          "depthChartPosition": "LOLB",
           "depthChartOrder": 1,
-          "yearsExp": 12,
-          "age": 35
-        },
-        "unrosteredInLeague": true,
-        "ownership": null
-      },
-      {
-        "count": 19271,
-        "player": {
-          "id": "8135",
-          "name": "Treylon Burks",
-          "firstName": "Treylon",
-          "lastName": "Burks",
-          "position": "WR",
-          "team": "WAS",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "RWR",
-          "depthChartOrder": 2,
-          "yearsExp": 4,
+          "yearsExp": 1,
           "age": 26
         },
         "unrosteredInLeague": true,
         "ownership": null
       },
       {
-        "count": 19082,
+        "count": 25317,
         "player": {
-          "id": "13414",
-          "name": "Kaelon Black",
-          "firstName": "Kaelon",
-          "lastName": "Black",
+          "id": "8136",
+          "name": "Rachaad White",
+          "firstName": "Rachaad",
+          "lastName": "White",
           "position": "RB",
-          "team": "SF",
+          "team": "WAS",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
@@ -18693,40 +18704,9 @@
             "RB"
           ],
           "depthChartPosition": "RB",
-          "depthChartOrder": 2,
-          "yearsExp": 0,
-          "age": 25
-        },
-        "unrosteredInLeague": false,
-        "ownership": {
-          "rosterId": 2,
-          "teamName": "Buckys Backfield",
-          "displayName": "NewYorkMetts",
-          "username": null,
-          "source": "roster_endpoint",
-          "slot": "bench"
-        }
-      },
-      {
-        "count": 18990,
-        "player": {
-          "id": "4039",
-          "name": "Cooper Kupp",
-          "firstName": "Cooper",
-          "lastName": "Kupp",
-          "position": "WR",
-          "team": "SEA",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "SWR",
-          "depthChartOrder": 2,
-          "yearsExp": 9,
-          "age": 33
+          "depthChartOrder": 3,
+          "yearsExp": 4,
+          "age": 27
         },
         "unrosteredInLeague": true,
         "ownership": null
@@ -18762,7 +18742,7 @@
           "depthChartOrder": 1,
           "yearsExp": 1,
           "age": 24,
-          "trendingAdds24h": 40912
+          "trendingAdds24h": 49096
         },
         {
           "id": "11562",
@@ -18782,27 +18762,7 @@
           "depthChartOrder": 1,
           "yearsExp": 2,
           "age": 26,
-          "trendingAdds24h": 31744
-        },
-        {
-          "id": "11648",
-          "name": "Kedon Slovis",
-          "firstName": "Kedon",
-          "lastName": "Slovis",
-          "position": "QB",
-          "team": "ARI",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "QB"
-          ],
-          "depthChartPosition": "QB",
-          "depthChartOrder": 1,
-          "yearsExp": 2,
-          "age": 25,
-          "trendingAdds24h": 18482
+          "trendingAdds24h": 42536
         },
         {
           "id": "9229",
@@ -18925,6 +18885,26 @@
           "trendingAdds24h": 0
         },
         {
+          "id": "11648",
+          "name": "Kedon Slovis",
+          "firstName": "Kedon",
+          "lastName": "Slovis",
+          "position": "QB",
+          "team": "ARI",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "QB"
+          ],
+          "depthChartPosition": "QB",
+          "depthChartOrder": 1,
+          "yearsExp": 2,
+          "age": 25,
+          "trendingAdds24h": 0
+        },
+        {
           "id": "12494",
           "name": "Kyle McCord",
           "firstName": "Kyle",
@@ -19004,7 +18984,7 @@
           "depthChartOrder": 2,
           "yearsExp": 3,
           "age": 25,
-          "trendingAdds24h": 171549
+          "trendingAdds24h": 195570
         },
         {
           "id": "2359",
@@ -19024,27 +19004,7 @@
           "depthChartOrder": 2,
           "yearsExp": 11,
           "age": 33,
-          "trendingAdds24h": 63495
-        },
-        {
-          "id": "9225",
-          "name": "Tank Bigsby",
-          "firstName": "Tank",
-          "lastName": "Bigsby",
-          "position": "RB",
-          "team": "PHI",
-          "status": "Inactive",
-          "injuryStatus": "IR",
-          "injuryBodyPart": "Abdomen",
-          "injuryNotes": "Surgery",
-          "fantasyPositions": [
-            "RB"
-          ],
-          "depthChartPosition": "RB",
-          "depthChartOrder": 4,
-          "yearsExp": 3,
-          "age": 24,
-          "trendingAdds24h": 38696
+          "trendingAdds24h": 85779
         },
         {
           "id": "13603",
@@ -19064,7 +19024,27 @@
           "depthChartOrder": 2,
           "yearsExp": 0,
           "age": 25,
-          "trendingAdds24h": 29344
+          "trendingAdds24h": 40752
+        },
+        {
+          "id": "9225",
+          "name": "Tank Bigsby",
+          "firstName": "Tank",
+          "lastName": "Bigsby",
+          "position": "RB",
+          "team": "PHI",
+          "status": "Inactive",
+          "injuryStatus": "IR",
+          "injuryBodyPart": "Abdomen",
+          "injuryNotes": "Surgery",
+          "fantasyPositions": [
+            "RB"
+          ],
+          "depthChartPosition": "RB",
+          "depthChartOrder": 4,
+          "yearsExp": 3,
+          "age": 24,
+          "trendingAdds24h": 33887
         },
         {
           "id": "11576",
@@ -19469,12 +19449,12 @@
       ],
       "WR": [
         {
-          "id": "8135",
-          "name": "Treylon Burks",
-          "firstName": "Treylon",
-          "lastName": "Burks",
+          "id": "4039",
+          "name": "Cooper Kupp",
+          "firstName": "Cooper",
+          "lastName": "Kupp",
           "position": "WR",
-          "team": "WAS",
+          "team": "SEA",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
@@ -19482,11 +19462,11 @@
           "fantasyPositions": [
             "WR"
           ],
-          "depthChartPosition": "RWR",
+          "depthChartPosition": "SWR",
           "depthChartOrder": 2,
-          "yearsExp": 4,
-          "age": 26,
-          "trendingAdds24h": 136801
+          "yearsExp": 9,
+          "age": 33,
+          "trendingAdds24h": 123480
         },
         {
           "id": "6783",
@@ -19506,27 +19486,7 @@
           "depthChartOrder": 3,
           "yearsExp": 6,
           "age": 27,
-          "trendingAdds24h": 65259
-        },
-        {
-          "id": "7812",
-          "name": "Simi Fehoko",
-          "firstName": "Simi",
-          "lastName": "Fehoko",
-          "position": "WR",
-          "team": "ARI",
-          "status": "Active",
-          "injuryStatus": null,
-          "injuryBodyPart": null,
-          "injuryNotes": null,
-          "fantasyPositions": [
-            "WR"
-          ],
-          "depthChartPosition": "SWR",
-          "depthChartOrder": 1,
-          "yearsExp": 5,
-          "age": 29,
-          "trendingAdds24h": 52632
+          "trendingAdds24h": 105786
         },
         {
           "id": "12492",
@@ -19546,15 +19506,15 @@
           "depthChartOrder": 3,
           "yearsExp": 1,
           "age": 23,
-          "trendingAdds24h": 51640
+          "trendingAdds24h": 84312
         },
         {
-          "id": "4039",
-          "name": "Cooper Kupp",
-          "firstName": "Cooper",
-          "lastName": "Kupp",
+          "id": "7812",
+          "name": "Simi Fehoko",
+          "firstName": "Simi",
+          "lastName": "Fehoko",
           "position": "WR",
-          "team": "SEA",
+          "team": "ARI",
           "status": "Active",
           "injuryStatus": null,
           "injuryBodyPart": null,
@@ -19563,10 +19523,10 @@
             "WR"
           ],
           "depthChartPosition": "SWR",
-          "depthChartOrder": 2,
-          "yearsExp": 9,
-          "age": 33,
-          "trendingAdds24h": 42186
+          "depthChartOrder": 1,
+          "yearsExp": 5,
+          "age": 29,
+          "trendingAdds24h": 68928
         },
         {
           "id": "4037",
@@ -19586,7 +19546,7 @@
           "depthChartOrder": 2,
           "yearsExp": 9,
           "age": 30,
-          "trendingAdds24h": 19788
+          "trendingAdds24h": 29280
         },
         {
           "id": "3155",
@@ -20067,6 +20027,26 @@
           "yearsExp": 0,
           "age": 23,
           "trendingAdds24h": 0
+        },
+        {
+          "id": "4177",
+          "name": "Mack Hollins",
+          "firstName": "Mack",
+          "lastName": "Hollins",
+          "position": "WR",
+          "team": "NE",
+          "status": "Active",
+          "injuryStatus": null,
+          "injuryBodyPart": null,
+          "injuryNotes": null,
+          "fantasyPositions": [
+            "WR"
+          ],
+          "depthChartPosition": "RWR",
+          "depthChartOrder": 3,
+          "yearsExp": 9,
+          "age": 33,
+          "trendingAdds24h": 0
         }
       ],
       "TE": [
@@ -20088,7 +20068,7 @@
           "depthChartOrder": 1,
           "yearsExp": 2,
           "age": 24,
-          "trendingAdds24h": 98292
+          "trendingAdds24h": 148506
         },
         {
           "id": "13299",
@@ -20108,7 +20088,7 @@
           "depthChartOrder": 1,
           "yearsExp": 0,
           "age": 25,
-          "trendingAdds24h": 46060
+          "trendingAdds24h": 62028
         },
         {
           "id": "12502",
@@ -20128,7 +20108,7 @@
           "depthChartOrder": 1,
           "yearsExp": 1,
           "age": 24,
-          "trendingAdds24h": 39424
+          "trendingAdds24h": 56966
         },
         {
           "id": "1339",
@@ -20148,7 +20128,7 @@
           "depthChartOrder": 2,
           "yearsExp": 13,
           "age": 36,
-          "trendingAdds24h": 32535
+          "trendingAdds24h": 48726
         },
         {
           "id": "11593",
@@ -20410,7 +20390,7 @@
           "depthChartOrder": 1,
           "yearsExp": 7,
           "age": 30,
-          "trendingAdds24h": 46136
+          "trendingAdds24h": 84400
         },
         {
           "id": "13545",
@@ -20430,7 +20410,7 @@
           "depthChartOrder": 1,
           "yearsExp": 0,
           "age": 23,
-          "trendingAdds24h": 33352
+          "trendingAdds24h": 66804
         },
         {
           "id": "11261",
@@ -20565,7 +20545,7 @@
         "fantasyPositions": [
           "DEF"
         ],
-        "trendingAdds24h": 19200
+        "trendingAdds24h": 32608
       }
     ],
     "defenses": [
@@ -20809,7 +20789,7 @@
         "depthChartOrder": 1,
         "yearsExp": 1,
         "age": 24,
-        "trendingAdds24h": 40912
+        "trendingAdds24h": 49096
       },
       {
         "id": "11562",
@@ -20829,27 +20809,7 @@
         "depthChartOrder": 1,
         "yearsExp": 2,
         "age": 26,
-        "trendingAdds24h": 31744
-      },
-      {
-        "id": "11648",
-        "name": "Kedon Slovis",
-        "firstName": "Kedon",
-        "lastName": "Slovis",
-        "position": "QB",
-        "team": "ARI",
-        "status": "Active",
-        "injuryStatus": null,
-        "injuryBodyPart": null,
-        "injuryNotes": null,
-        "fantasyPositions": [
-          "QB"
-        ],
-        "depthChartPosition": "QB",
-        "depthChartOrder": 1,
-        "yearsExp": 2,
-        "age": 25,
-        "trendingAdds24h": 18482
+        "trendingAdds24h": 42536
       },
       {
         "id": "9229",
@@ -20972,6 +20932,26 @@
         "trendingAdds24h": 0
       },
       {
+        "id": "11648",
+        "name": "Kedon Slovis",
+        "firstName": "Kedon",
+        "lastName": "Slovis",
+        "position": "QB",
+        "team": "ARI",
+        "status": "Active",
+        "injuryStatus": null,
+        "injuryBodyPart": null,
+        "injuryNotes": null,
+        "fantasyPositions": [
+          "QB"
+        ],
+        "depthChartPosition": "QB",
+        "depthChartOrder": 1,
+        "yearsExp": 2,
+        "age": 25,
+        "trendingAdds24h": 0
+      },
+      {
         "id": "12494",
         "name": "Kyle McCord",
         "firstName": "Kyle",
@@ -21049,7 +21029,7 @@
         "depthChartOrder": 2,
         "yearsExp": 3,
         "age": 25,
-        "trendingAdds24h": 171549
+        "trendingAdds24h": 195570
       },
       {
         "id": "2359",
@@ -21069,27 +21049,7 @@
         "depthChartOrder": 2,
         "yearsExp": 11,
         "age": 33,
-        "trendingAdds24h": 63495
-      },
-      {
-        "id": "9225",
-        "name": "Tank Bigsby",
-        "firstName": "Tank",
-        "lastName": "Bigsby",
-        "position": "RB",
-        "team": "PHI",
-        "status": "Inactive",
-        "injuryStatus": "IR",
-        "injuryBodyPart": "Abdomen",
-        "injuryNotes": "Surgery",
-        "fantasyPositions": [
-          "RB"
-        ],
-        "depthChartPosition": "RB",
-        "depthChartOrder": 4,
-        "yearsExp": 3,
-        "age": 24,
-        "trendingAdds24h": 38696
+        "trendingAdds24h": 85779
       },
       {
         "id": "13603",
@@ -21109,7 +21069,27 @@
         "depthChartOrder": 2,
         "yearsExp": 0,
         "age": 25,
-        "trendingAdds24h": 29344
+        "trendingAdds24h": 40752
+      },
+      {
+        "id": "9225",
+        "name": "Tank Bigsby",
+        "firstName": "Tank",
+        "lastName": "Bigsby",
+        "position": "RB",
+        "team": "PHI",
+        "status": "Inactive",
+        "injuryStatus": "IR",
+        "injuryBodyPart": "Abdomen",
+        "injuryNotes": "Surgery",
+        "fantasyPositions": [
+          "RB"
+        ],
+        "depthChartPosition": "RB",
+        "depthChartOrder": 4,
+        "yearsExp": 3,
+        "age": 24,
+        "trendingAdds24h": 33887
       },
       {
         "id": "11576",
@@ -21512,12 +21492,12 @@
         "trendingAdds24h": 0
       },
       {
-        "id": "8135",
-        "name": "Treylon Burks",
-        "firstName": "Treylon",
-        "lastName": "Burks",
+        "id": "4039",
+        "name": "Cooper Kupp",
+        "firstName": "Cooper",
+        "lastName": "Kupp",
         "position": "WR",
-        "team": "WAS",
+        "team": "SEA",
         "status": "Active",
         "injuryStatus": null,
         "injuryBodyPart": null,
@@ -21525,11 +21505,11 @@
         "fantasyPositions": [
           "WR"
         ],
-        "depthChartPosition": "RWR",
+        "depthChartPosition": "SWR",
         "depthChartOrder": 2,
-        "yearsExp": 4,
-        "age": 26,
-        "trendingAdds24h": 136801
+        "yearsExp": 9,
+        "age": 33,
+        "trendingAdds24h": 123480
       },
       {
         "id": "6783",
@@ -21549,27 +21529,7 @@
         "depthChartOrder": 3,
         "yearsExp": 6,
         "age": 27,
-        "trendingAdds24h": 65259
-      },
-      {
-        "id": "7812",
-        "name": "Simi Fehoko",
-        "firstName": "Simi",
-        "lastName": "Fehoko",
-        "position": "WR",
-        "team": "ARI",
-        "status": "Active",
-        "injuryStatus": null,
-        "injuryBodyPart": null,
-        "injuryNotes": null,
-        "fantasyPositions": [
-          "WR"
-        ],
-        "depthChartPosition": "SWR",
-        "depthChartOrder": 1,
-        "yearsExp": 5,
-        "age": 29,
-        "trendingAdds24h": 52632
+        "trendingAdds24h": 105786
       },
       {
         "id": "12492",
@@ -21589,15 +21549,15 @@
         "depthChartOrder": 3,
         "yearsExp": 1,
         "age": 23,
-        "trendingAdds24h": 51640
+        "trendingAdds24h": 84312
       },
       {
-        "id": "4039",
-        "name": "Cooper Kupp",
-        "firstName": "Cooper",
-        "lastName": "Kupp",
+        "id": "7812",
+        "name": "Simi Fehoko",
+        "firstName": "Simi",
+        "lastName": "Fehoko",
         "position": "WR",
-        "team": "SEA",
+        "team": "ARI",
         "status": "Active",
         "injuryStatus": null,
         "injuryBodyPart": null,
@@ -21606,10 +21566,10 @@
           "WR"
         ],
         "depthChartPosition": "SWR",
-        "depthChartOrder": 2,
-        "yearsExp": 9,
-        "age": 33,
-        "trendingAdds24h": 42186
+        "depthChartOrder": 1,
+        "yearsExp": 5,
+        "age": 29,
+        "trendingAdds24h": 68928
       },
       {
         "id": "4037",
@@ -21629,7 +21589,7 @@
         "depthChartOrder": 2,
         "yearsExp": 9,
         "age": 30,
-        "trendingAdds24h": 19788
+        "trendingAdds24h": 29280
       },
       {
         "id": "3155",
@@ -22112,6 +22072,26 @@
         "trendingAdds24h": 0
       },
       {
+        "id": "4177",
+        "name": "Mack Hollins",
+        "firstName": "Mack",
+        "lastName": "Hollins",
+        "position": "WR",
+        "team": "NE",
+        "status": "Active",
+        "injuryStatus": null,
+        "injuryBodyPart": null,
+        "injuryNotes": null,
+        "fantasyPositions": [
+          "WR"
+        ],
+        "depthChartPosition": "RWR",
+        "depthChartOrder": 3,
+        "yearsExp": 9,
+        "age": 33,
+        "trendingAdds24h": 0
+      },
+      {
         "id": "11603",
         "name": "AJ Barner",
         "firstName": "AJ",
@@ -22129,7 +22109,7 @@
         "depthChartOrder": 1,
         "yearsExp": 2,
         "age": 24,
-        "trendingAdds24h": 98292
+        "trendingAdds24h": 148506
       },
       {
         "id": "13299",
@@ -22149,7 +22129,7 @@
         "depthChartOrder": 1,
         "yearsExp": 0,
         "age": 25,
-        "trendingAdds24h": 46060
+        "trendingAdds24h": 62028
       },
       {
         "id": "12502",
@@ -22169,7 +22149,7 @@
         "depthChartOrder": 1,
         "yearsExp": 1,
         "age": 24,
-        "trendingAdds24h": 39424
+        "trendingAdds24h": 56966
       },
       {
         "id": "1339",
@@ -22189,7 +22169,7 @@
         "depthChartOrder": 2,
         "yearsExp": 13,
         "age": 36,
-        "trendingAdds24h": 32535
+        "trendingAdds24h": 48726
       },
       {
         "id": "11593",
@@ -22449,7 +22429,7 @@
         "depthChartOrder": 1,
         "yearsExp": 7,
         "age": 30,
-        "trendingAdds24h": 46136
+        "trendingAdds24h": 84400
       },
       {
         "id": "13545",
@@ -22469,7 +22449,7 @@
         "depthChartOrder": 1,
         "yearsExp": 0,
         "age": 23,
-        "trendingAdds24h": 33352
+        "trendingAdds24h": 66804
       },
       {
         "id": "11261",
@@ -22601,7 +22581,7 @@
         "fantasyPositions": [
           "DEF"
         ],
-        "trendingAdds24h": 19200
+        "trendingAdds24h": 32608
       },
       {
         "id": "ATL",
